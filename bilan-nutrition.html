@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Bilan nutrition chien et chat en ligne · Aurélia Vetnurse</title>
+<meta name="description" content="Bilan nutritionnel personnalisé pour chien et chat, en visio ou à domicile en Haute-Savoie. Calculs réels, indépendant de toute marque. France, Suisse romande et Belgique.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aureliavetnurse.fr/bilan-nutrition.html">
+<meta property="og:title" content="Bilan nutrition chien et chat en ligne · Aurélia Vetnurse">
+<meta property="og:url" content="https://aureliavetnurse.fr/bilan-nutrition.html">
+<meta property="og:locale" content="fr_FR">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Bilan nutrition chien et chat en ligne · Aurélia Vetnurse</title>
+<meta name="description" content="Bilan nutritionnel personnalisé pour chien et chat, en visio ou à domicile en Haute-Savoie. Calculs réels, indépendant de toute marque. France, Suisse romande et Belgique.">
+<link rel="stylesheet" href="ds/styles.css">
+<script src="ds/_ds_bundle.js"></script>
+<style>body{margin:0;background:var(--brand-lavande)}html{scroll-behavior:smooth}a{color:var(--black)}a:hover{color:var(--brand-mauve)}</style>
+</helmet>
+<div style="font-family:var(--font-body);color:var(--black);background:var(--brand-lavande)">
+<header style="position:sticky;top:0;z-index:30;background:var(--brand-mauve);height:auto;min-height:72px">
+  <div style="max-width:1240px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--white)">
+      <img src="assets/logo/logo-aurelia-vetnurse-mark-light.svg" alt="" style="height:48px">
+      <span style="font:400 16px/1 var(--font-display)">Aurélia Vetnurse</span>
+    </a>
+    <sc-if value="{{ navIsMobile }}" hint-placeholder-val="{{ false }}">
+      <button type="button" onClick="{{ toggleNav }}" aria-label="Menu" style="margin-left:auto;background:transparent;border:1px solid var(--brand-lavande);border-radius:25px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="{{ navIcon }}" size="{{ 22 }}" color="var(--white)" hint-size="22px,22px"></x-import></button>
+    </sc-if>
+    <nav style="display:{{ navDisplay }};flex-direction:{{ navDir }};column-gap:18px;row-gap:{{ navRowGap }};margin-left:auto;flex-wrap:{{ navWrap }};align-items:{{ navAlign }};justify-content:{{ navJustify }};font:400 14px/1 var(--font-body);width:{{ navWidth }};padding:{{ navPad }}">
+      <a href="index.html" style="color:var(--white);text-decoration:none;padding-bottom:4px">Accueil</a>
+      <a href="bilan-nutrition.html" style="color:var(--white);text-decoration:none;border-bottom:1px solid var(--white);padding-bottom:4px">Bilan nutrition</a>
+      <div onMouseEnter="{{ ddOpen }}" onMouseLeave="{{ ddClose }}" style="position:relative">
+        <a href="formations.html" style="color:var(--white);text-decoration:none;padding-bottom:4px;display:inline-flex;align-items:center;gap:4px">Formations<x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="chevron-down" size="{{ 14 }}" color="var(--white)" hint-size="14px,14px"></x-import></a>
+        <sc-if value="{{ dd }}" hint-placeholder-val="{{ false }}">
+          <div style="position:absolute;top:100%;left:-16px;padding-top:10px;z-index:40">
+            <div style="background:var(--brand-lavande);min-width:260px;padding:8px 0;box-shadow:var(--shadow-float);display:flex;flex-direction:column">
+              <a href="formation-premiers-secours.html" style="padding:12px 16px;text-decoration:none;font:400 14px/1.3 var(--font-body);color:var(--black)" style-hover="background:var(--white)">Premiers secours canin et félin</a>
+              <a href="formation-nutrition.html" style="padding:12px 16px;text-decoration:none;font:400 14px/1.3 var(--font-body);color:var(--black)" style-hover="background:var(--white)">Nutrition canine et féline</a>
+            </div>
+          </div>
+        </sc-if>
+      </div>
+      <a href="accompagnement-professionnel.html" style="color:var(--white);text-decoration:none;padding-bottom:4px">Accompagnement professionnel</a>
+      <a href="a-propos.html" style="color:var(--white);text-decoration:none;padding-bottom:4px">À propos</a>
+      <a href="contact.html" style="color:var(--white);text-decoration:none;padding-bottom:4px">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section style="min-height:calc(100vh - 72px);display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(var(--overlay-photo),var(--overlay-photo)),url(assets/photos/bilan-hero-golden.jpg) center/cover;color:var(--brand-lavande)">
+  <div style="max-width:820px;padding:96px 24px;display:flex;flex-direction:column;align-items:center;gap:20px">
+    <span style="font:300 14px/1.4 var(--font-display);letter-spacing:0.14em;text-transform:uppercase;color:var(--brand-lavande)">🐾 Bilan nutritionnel personnalisé</span>
+    <h1 style="font:var(--type-h1);color:var(--brand-lavande);margin:0;text-wrap:balance">Bilan nutrition pour chien et chat en ligne</h1>
+    <p style="font:italic 400 18px/1.6 var(--font-body);max-width:660px;margin:0">Tu cherches un nutritionniste pour ton chien ou ton chat ?<br>Je suis ASV (Auxiliaire spécialisée vétérinaire) formée en nutrition, basée à Thonon-les-Bains (Haute-Savoie), un profil paramédical vétérinaire, formé au terrain, indépendant de toute marque et de tout laboratoire.</p>
+    <p style="font:var(--type-small);max-width:660px;margin:0">Pas de gamme à te vendre, pas de commission derrière tes croquettes. Juste une analyse construite sur les besoins réels de ton animal, depuis n'importe où en France et dans les pays francophones.</p>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:8px">
+      <a href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener" style="text-decoration:none"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Button" variant="light" size="sm" hint-size="auto,40px">Appel découverte GRATUIT - Sans engagement</x-import></a>
+      <a href="#formules" style="text-decoration:none"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Button" variant="outline-light" size="sm" hint-size="auto,40px">Voir les formules</x-import></a>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--brand-creme);padding:32px 24px">
+  <div style="max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:24px">
+    <div style="display:flex;gap:14px;align-items:center"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="video" size="{{ 26 }}" color="var(--brand-mauve)" hint-size="26px,26px"></x-import><span style="font:400 16px/1.4 var(--font-body)">En ligne, partout en France et dans les pays francophones</span></div>
+    <div style="display:flex;gap:14px;align-items:center"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="heart" size="{{ 26 }}" color="var(--brand-mauve)" hint-size="26px,26px"></x-import><span style="font:400 16px/1.4 var(--font-body)">Indépendante de toute marque et de tout laboratoire</span></div>
+    <div style="display:flex;gap:14px;align-items:center"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="clock" size="{{ 26 }}" color="var(--brand-mauve)" hint-size="26px,26px"></x-import><span style="font:400 16px/1.4 var(--font-body)">Ton bilan écrit sous 3 à 5 jours ouvrés</span></div>
+    <div style="display:flex;gap:14px;align-items:center"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="stethoscope" size="{{ 26 }}" color="var(--brand-mauve)" hint-size="26px,26px"></x-import><span style="font:400 16px/1.4 var(--font-body)">Je travaille en lien avec ton vétérinaire traitant</span></div>
+  </div>
+</section>
+
+<section style="background:var(--white);padding:96px 24px">
+  <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
+    <div style="text-align:center;display:flex;flex-direction:column;gap:10px">
+      <h2 style="font:var(--type-h2);margin:0">C'est quoi concrètement ?</h2>
+      <p style="font:var(--type-small);margin:0">Le bilan se déroule en 3 étapes simples.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px;align-items:center">
+      <div style="overflow:hidden;aspect-ratio:4/3"><img src="assets/photos/bilan-etape-rdv-visio.jpg" alt="Aurélia Vetnurse en consultation nutritionnelle en visio avec une cliente" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 380ms var(--ease-soft)" style-hover="transform:scale(1.06)"></div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span style="font:300 64px/1 var(--font-display);color:var(--brand-poudre)">01</span>
+        <h3 style="margin:0">Le rendez-vous (30/45 min)</h3>
+        <p style="font:var(--type-small);margin:0">On échange sur le mode de vie de ton chien ou chat, sa santé, ses antécédents, son alimentation actuelle et tes objectifs.<br>Je suis entièrement disponible, aucun calcul en direct.</p>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center">
+      <div style="flex:1 1 340px;display:flex;flex-direction:column;gap:14px">
+        <span style="font:300 64px/1 var(--font-display);color:var(--brand-poudre)">02</span>
+        <h3 style="margin:0">L'analyse : le gros du travail</h3>
+        <p style="font:var(--type-small);margin:0">Je calcule les besoins réels de ton chien ou chat et je les compare à ce que tu lui donnes.</p>
+        <p style="font:var(--type-small);margin:0">Si ça matche → ration exacte.<br>Si ça ne matche pas → je fais toutes les recherches pour toi.</p>
+      </div>
+      <div style="flex:1 1 340px;overflow:hidden;aspect-ratio:4/3"><img src="assets/photos/bilan-etape-analyse.jpg" alt="Analyse nutritionnelle et calculs des besoins réels de l'animal" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 380ms var(--ease-soft)" style-hover="transform:scale(1.06)"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px;align-items:center">
+      <div style="overflow:hidden;aspect-ratio:4/3"><img src="assets/photos/bilan-etape-ecrit.jpg" alt="Chien Appenzeller heureux après un bilan nutritionnel personnalisé" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 380ms var(--ease-soft)" style-hover="transform:scale(1.06)"></div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span style="font:300 64px/1 var(--font-display);color:var(--brand-poudre)">03</span>
+        <h3 style="margin:0">Le bilan écrit : 3 volets</h3>
+        <p style="font:var(--type-small);margin:0">Tu reçois un document complet par mail : résumé du rendez-vous, calculs, et recommandations personnalisées (ration, quantités, ajustements).</p>
+        <p style="font:var(--type-small);margin:0">Le résultat est envoyé entre 3 et 5 jours ouvrés.<br>Si tu as choisi le bilan + suivi, je reste disponible jusqu'au rendez-vous de suivi un mois après.</p>
+      </div>
+    </div>
+    <div style="background:var(--brand-lavande);padding:32px 36px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div style="display:flex;gap:16px;align-items:center;flex:1 1 300px">
+        <x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="file-text" size="{{ 32 }}" color="var(--brand-mauve)" hint-size="32px,32px"></x-import>
+        <h3 style="margin:0">Découvre un exemple de bilan nutrition complet.</h3>
+      </div>
+      <a href="assets/docs/exemple-bilan-nutrition.pdf" target="_blank" rel="noopener" style="text-decoration:none;flex:none"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Button" size="sm" icon-left="download" hint-size="auto,40px">Télécharger</x-import></a>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--brand-creme);padding:96px 24px">
+  <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+    <h2 style="font:var(--type-h2);margin:0;text-align:center">Ce bilan est fait pour toi si …</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px">
+      <sc-for list="{{ pourToi }}" as="p" hint-placeholder-count="4">
+        <div style="background:var(--white);padding:28px 24px;display:flex;gap:18px;align-items:center">
+          <span style="flex:none;width:44px;height:44px;border-radius:25px;background:var(--brand-lavande);display:flex;align-items:center;justify-content:center"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="check" size="{{ 22 }}" color="var(--brand-mauve)" hint-size="22px,22px"></x-import></span>
+          <p style="font:400 17px/1.5 var(--font-body);margin:0">{{ p }}</p>
+        </div>
+      </sc-for>
+    </div>
+    <div style="display:flex;gap:16px;align-items:center;justify-content:center;max-width:760px;margin:0 auto">
+      <span style="flex:none;width:40px;height:40px;border-radius:25px;border:1px solid var(--black);display:flex;align-items:center;justify-content:center"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="x" size="{{ 20 }}" hint-size="20px,20px"></x-import></span>
+      <p style="font:700 16px/1.5 var(--font-body);margin:0">Ce bilan n'est pas fait pour toi si tu cherches une solution miracle en 24h ou une réponse toute faite sans réflexion.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--white);padding:56px 24px">
+  <div style="max-width:820px;margin:0 auto;display:flex;gap:28px;align-items:center;flex-wrap:wrap">
+    <img src="assets/photos/aurelia-portrait-web.jpg" alt="Aurélia Vetnurse" style="width:120px;height:120px;object-fit:cover;object-position:center 30%;display:block;flex:none">
+    <div style="flex:1 1 320px;display:flex;flex-direction:column;gap:10px">
+      <span style="font:300 13px/1.4 var(--font-display);letter-spacing:0.14em;text-transform:uppercase;color:var(--brand-mauve)">Aurélia Vetnurse, ASV en Haute-Savoie</span>
+      <p style="font:500 20px/1.4 var(--font-display);margin:0">13 ans au plus près des animaux et des humains qui veulent bien faire.</p>
+      <p style="font:400 16px/1.5 var(--font-body);margin:0;color:var(--fg-2)">ASV diplômée d'État, entre la clinique vétérinaire, l'urgence téléphonique et le conseil terrain.</p>
+    </div>
+    <div style="flex:none;white-space:nowrap"><a href="a-propos.html" style="text-decoration:none"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Button" variant="outline" size="sm" hint-size="auto,40px">Découvre mon parcours</x-import></a></div>
+  </div>
+</section>
+
+<section id="formules" style="background:var(--brand-lavande);padding:96px 24px;scroll-margin-top:72px">
+  <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
+    <h2 style="font:var(--type-h2);margin:0 0 12px;text-align:center;text-wrap:balance">Choisis la formule la plus adaptée à ton animal.</h2>
+    <div style="background:var(--brand-mauve);color:var(--white);padding:32px 36px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div style="display:flex;flex-direction:column;gap:8px;flex:1 1 320px">
+        <span style="font:300 13px/1 var(--font-display);letter-spacing:0.14em;text-transform:uppercase">Appel Gratuit · 15 min · Téléphone</span>
+        <h3 style="color:var(--white);margin:0">Définir si je peux t'aider, et comment.</h3>
+      </div>
+      <a href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener" style="text-decoration:none;flex:none;white-space:nowrap"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Button" variant="light" size="sm" hint-size="auto,40px">Appel découverte GRATUIT - Sans engagement</x-import></a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px 16px;padding-top:12px">
+      <sc-for list="{{ formules }}" as="f" hint-placeholder-count="4">
+        <div style="position:relative;background:var(--white);padding:28px 24px;display:flex;flex-direction:column;gap:14px;transition:transform 280ms var(--ease-soft)" style-hover="transform:translateY(-4px)">
+          <sc-if value="{{ f.reco }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;top:-12px;left:12px;white-space:nowrap"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Badge" tone="mauve" size="sm" hint-size="auto,24px">Formule la plus recommandée</x-import></div></sc-if>
+          <h4 style="font:600 18px/1.3 var(--font-display);margin:0">{{ f.nom }}</h4>
+          <span style="font:500 40px/1 var(--font-display);color:var(--brand-mauve)">{{ f.prix }}</span>
+          <span style="font:400 14px/1.4 var(--font-body);color:var(--fg-3)">{{ f.meta }}</span>
+          <p style="font:400 15px/1.5 var(--font-body);margin:0;padding-top:14px;border-top:1px solid var(--mauve-200)">{{ f.obj }}</p>
+          <sc-for list="{{ f.feats }}" as="x" hint-placeholder-count="1">
+            <span style="display:flex;gap:8px;align-items:center;font:400 14px/1.4 var(--font-body)"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="circle-check" size="{{ 18 }}" color="var(--brand-mauve)" hint-size="18px,18px"></x-import>{{ x }}</span>
+          </sc-for>
+        </div>
+      </sc-for>
+    </div>
+    <p style="font:var(--type-small);margin:0;text-align:center">🐾 Pour chaque animal supplémentaire, une réduction de 10 euros est appliquée !</p>
+  </div>
+</section>
+
+<section style="background:var(--white);padding:96px 24px 48px">
+  <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+    <div style="text-align:center;display:flex;flex-direction:column;gap:10px">
+      <h2 style="font:var(--type-h2);margin:0">Ils ont fait le bilan, ils en parlent mieux que moi !</h2>
+      <p style="font:italic 400 15px/1.6 var(--font-body);margin:0">Tous les témoignages sont à retrouver sur la page Instagram !</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px">
+      <sc-for list="{{ temoins }}" as="t" hint-placeholder-count="3">
+        <div style="background:var(--brand-lavande);padding:32px 28px;display:flex;flex-direction:column;gap:16px">
+          <span style="font:400 15px/1 var(--font-body)">⭐⭐⭐⭐⭐</span>
+          <p style="font:italic 400 16px/1.6 var(--font-body);margin:0;flex:1">{{ t.q }}</p>
+          <span style="font:600 15px/1.3 var(--font-display)">{{ t.n }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--white);padding:0 0 96px">
+  <div style="max-width:1040px;margin:0 auto 20px;padding:0 24px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap">
+    <h4 style="font:600 18px/1.3 var(--font-display);margin:0;text-wrap:wrap;flex:1 1 auto">Leurs retours en story</h4>
+    <span style="font:400 14px/1.4 var(--font-body);color:var(--fg-3)">Fais défiler, clique pour agrandir</span>
+  </div>
+  <div style="display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:max(24px,calc((100% - 992px)/2));padding:0 max(24px,calc((100% - 992px)/2)) 12px;scrollbar-width:thin">
+    <sc-for list="{{ stories }}" as="s" hint-placeholder-count="5">
+      <button onClick="{{ s.open }}" aria-label="Agrandir le témoignage" style="flex:none;scroll-snap-align:start;border:0;padding:0;background:var(--brand-lavande);cursor:zoom-in;height:440px;transition:opacity 140ms var(--ease-soft)" style-hover="opacity:.88">
+        <img src="{{ s.src }}" alt="Témoignage client en story Instagram" loading="lazy" style="height:100%;width:auto;display:block">
+      </button>
+    </sc-for>
+  </div>
+</section>
+
+<sc-if value="{{ lbOpen }}" hint-placeholder-val="{{ false }}">
+  <div onClick="{{ closeLb }}" style="position:fixed;inset:0;z-index:100;background:var(--overlay-photo);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out">
+    <img src="{{ lbSrc }}" alt="Témoignage client en story Instagram" style="max-height:92vh;max-width:100%;display:block;box-shadow:var(--shadow-float)">
+  </div>
+</sc-if>
+
+<section style="background:var(--brand-poudre);padding:96px 24px">
+  <div style="max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:48px">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <h2 style="font:var(--type-h2);margin:0">Questions fréquentes avant bilan</h2>
+      <p style="font:var(--type-small);margin:0">Tu te demande si ce bilan est vraiment fait pour ton animal ? Je réponds à tes doutes les plus courants !</p>
+    </div>
+    <x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Accordion" items="{{ faq }}" default-open="{{ 0 }}" hint-size="100%,400px"></x-import>
+  </div>
+</section>
+
+<section style="background:var(--white);padding:96px 24px">
+  <div style="max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:48px;align-items:center">
+    <img src="assets/photos/ebook-envers-gamelle.jpg" alt="Smartphone affichant les ressources d'Aurélia Vetnurse, ebooks et conseils nutrition canine et féline" style="width:100%;max-width:360px;display:block;justify-self:center">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <h3 style="margin:0">Pas encore prêt(e) pour un bilan complet ?</h3>
+      <p style="font:var(--type-small);margin:0">Pas de problème.<br>Je propose aussi :<br>Des <b>ebooks pédagogiques</b> pour mieux comprendre l'alimentation de ton chien ou chat, à ton rythme.<br>Une <b>Reco Express</b> pour un avis professionnel rapide, sans engagement long.</p>
+      <p style="font:var(--type-small);margin:0">Et si un jour tu ressens le besoin d'aller plus loin, le bilan reste toujours disponible !</p>
+      <div style="display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:8px">
+        <a href="https://payhip.com/AureliaVetnurse" target="_blank" rel="noopener" style="text-decoration:none"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Button" size="sm" hint-size="auto,40px">Découvrir les Ebooks</x-import></a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSf6rYlGV3maQJQ8dbYeDnnfSNA3h2el7lA4wlU55iP2pnZTbw/viewform" target="_blank" rel="noopener" style="text-decoration:none"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Button" variant="outline" size="sm" hint-size="auto,40px">Formulaire Reco Express</x-import></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(var(--overlay-mauve),var(--overlay-mauve)),url(assets/photos/truffe-gros-plan.jpg) center/cover;background-color:var(--brand-mauve);color:var(--white);padding:112px 24px;text-align:center">
+  <div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:20px">
+    <h2 style="font:var(--type-h2);color:var(--white);margin:0">Appel découverte GRATUIT - Sans engagement</h2>
+    <p style="font:var(--type-small);margin:0">Définir si je peux t'aider, et comment.</p>
+    <a href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener" style="text-decoration:none"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Button" variant="light" size="sm" hint-size="auto,40px">Réserver mon appel gratuit</x-import></a>
+  </div>
+</section>
+
+<sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--brand-mauve);padding:12px 16px;display:flex;justify-content:center">
+    <a href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener" style="text-decoration:none"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Button" variant="light" size="sm" hint-size="auto,40px">Appel découverte GRATUIT</x-import></a>
+  </div>
+</sc-if>
+
+<footer style="background:var(--brand-lavande);border-top:1px solid var(--mauve-200);padding:44px 24px 96px">
+  <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:28px">
+      <div style="display:flex;flex-direction:column;gap:12px;grid-column:span 1">
+        <a href="index.html" style="display:block;text-decoration:none"><img src="assets/logo/logo-aurelia-vetnurse-lockup.svg" alt="Aurélia Vetnurse, nutrition et premiers secours" style="height:64px;width:auto;display:block"></a>
+        <p style="font:400 14px/1.55 var(--font-body);margin:0;color:var(--fg-2)">Nutrition, premiers secours et prévention santé du chien et du chat. Basée à Thonon-les-Bains (Haute-Savoie), en ligne pour la France, la Suisse romande et la Belgique.</p>
+        <a href="https://www.instagram.com/aurelia.vetnurse/" target="_blank" rel="noopener" aria-label="Instagram" style="width:38px;height:38px;border-radius:25px;border:1px solid var(--brand-mauve);display:flex;align-items:center;justify-content:center;transition:background 140ms var(--ease-soft)" style-hover="background:var(--white)"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="instagram" size="{{ 20 }}" color="var(--brand-mauve)" hint-size="20px,20px"></x-import></a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:9px">
+        <span style="font:600 13px/1.3 var(--font-display);letter-spacing:0.08em;text-transform:uppercase;color:var(--brand-mauve)">Particuliers</span>
+        <a href="bilan-nutrition.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Bilan nutrition</a>
+        <a href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Appel découverte gratuit</a>
+        <a href="formation-premiers-secours.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Premiers secours canin et félin</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:9px">
+        <span style="font:600 13px/1.3 var(--font-display);letter-spacing:0.08em;text-transform:uppercase;color:var(--brand-mauve)">Professionnels</span>
+        <a href="formations.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Formations</a>
+        <a href="formation-nutrition.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Nutrition canine et féline</a>
+        <a href="accompagnement-professionnel.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Accompagnement professionnel</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:9px">
+        <span style="font:600 13px/1.3 var(--font-display);letter-spacing:0.08em;text-transform:uppercase;color:var(--brand-mauve)">Aurélia</span>
+        <a href="a-propos.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">À propos</a>
+        <a href="contact.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Contact</a>
+        <a href="mailto:aurelia.vetnurse@gmail.com" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">aurelia.vetnurse@gmail.com</a>
+        <a href="https://aulpia.fr/" target="_blank" rel="noopener" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Aulpia, ma gourde pour chien actif</a>
+      </div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--mauve-200);font:400 12px/1.5 var(--font-body);color:var(--fg-2)">
+      <span>© 2026 Aurélia Vetnurse – Formation Animale · NDA 84740537674</span>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="mentions-legales.html" style="color:var(--fg-2)">Mentions légales</a><a href="mentions-legales.html#confidentialite" style="color:var(--fg-2)">Politique de confidentialité</a><a href="mentions-legales.html#cookies" style="color:var(--fg-2)">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { lb: null, mobile: false };
+  componentDidMount() {
+    this.mq = window.matchMedia('(max-width: 720px)');
+    this.onMq = () => this.setState({ mobile: this.mq.matches });
+    this.onMq();
+    this.mq.addEventListener('change', this.onMq);
+    this.onKey = e => {
+      if (this.state.lb === null) return;
+      if (e.key === 'Escape') this.setState({ lb: null });
+      if (e.key === 'ArrowRight') this.setState(s => ({ lb: (s.lb + 1) % 9 }));
+      if (e.key === 'ArrowLeft') this.setState(s => ({ lb: (s.lb + 8) % 9 }));
+    };
+    window.addEventListener('keydown', this.onKey);
+  }
+  componentWillUnmount() { window.removeEventListener('keydown', this.onKey); this.mq && this.mq.removeEventListener('change', this.onMq); }
+  navVals() {
+    if (!this._navInit) { this._navInit = true; this._onNavResize = () => this.forceUpdate(); window.addEventListener('resize', this._onNavResize); }
+    const m = window.innerWidth <= 820, open = !!this._navOpen;
+    return {
+      navIsMobile: m, navIcon: open ? 'x' : 'menu',
+      navDisplay: m && !open ? 'none' : 'flex', navDir: m ? 'column' : 'row', navRowGap: m ? '18px' : '12px',
+      navWidth: m ? '100%' : 'auto', navWrap: m ? 'nowrap' : 'wrap', navAlign: m ? 'flex-start' : 'center', navJustify: m ? 'flex-start' : 'flex-end', navPad: m ? '8px 0 16px' : '0',
+      toggleNav: () => { this._navOpen = !this._navOpen; this.forceUpdate(); },
+    };
+  }
+  renderVals() { return { ...this._renderVals0(), ...this.navVals() }; }
+  _renderVals0() {
+    const srcs = [1, 2, 3, 5, 6, 7, 13, 18, 20].map(n => 'assets/temoignages/story-' + String(n).padStart(2, '0') + '.png');
+    const NA = 'Réponse à reprendre du site actuel.';
+    return {
+      dd: !!(this.state && this.state.dd), ddOpen: () => this.setState({ dd: true }), ddClose: () => this.setState({ dd: false }),
+      stories: srcs.map((src, i) => ({ src, open: () => this.setState({ lb: i }) })),
+      isMobile: this.state.mobile,
+      lbOpen: this.state.lb !== null,
+      lbSrc: this.state.lb !== null ? srcs[this.state.lb] : '',
+      closeLb: () => this.setState({ lb: null }),
+      pourToi: ["Tu veux comprendre ce que tu donnes à ton chien ou ton chat.", "Tu es prêt(e) à remettre certaines habitudes en question.", "Tu cherches des conseils concrets, pas des dogmes.", "Tu as déjà testé plusieurs alimentations sans résultat clair."],
+      formules: [
+        { nom: 'Bilan', prix: '60 €', meta: '45 min · Visio ou domicile', obj: 'Analyse complète', feats: ['Documents personnalisés'] },
+        { nom: 'Bilan + Suivi', reco: true, prix: '80 €', meta: '45 + 15 min · Visio ou domicile', obj: 'Analyse complète + ajustements', feats: ['Documents personnalisés', 'Suivi'] },
+        { nom: 'Reco Express', prix: '25 €', meta: 'Écrit', obj: "Analyse rapide de l'alimentation actuelle", feats: ['Documents personnalisés'] },
+        { nom: 'Suivi', prix: '40 €', meta: '15 min · Visio', obj: 'Ajuster la ration / répondre aux questions', feats: ['Documents personnalisés'] },
+      ],
+      temoins: [
+        { n: 'Julie, propriétaire de Rocky', q: "\"Un grand merci à Aurélia pour son accompagnement personnalisé ! Grâce à son bilan nutritionnel, j'ai enfin compris comment équilibrer l'alimentation de mon chien Rocky. On a adapté ses rations et depuis, il est en pleine forme et même son poids est parfait !\"" },
+        { n: "Clara, propriétaire d'Uma", q: "\"J'ai fait un bilan nutritionnel pour Uma à la suite d'une sensibilité digestive. Aurélia a su me rassurer et a répondu à toutes mes questions. Uma n'a plus de douleurs digestives grâce à sa nouvelle alimentation, c'est un soulagement énorme.\"" },
+        { n: 'Cécile, propriétaire de Sira', q: "\"J'ai consulté Aurélia pour la nutrition de Sira qui présentait des soucis de locomotion. Après une analyse concrète, il s'avérait que ses croquettes manquaient de protéines. Depuis le changement d'alimentation, son état général s'est nettement amélioré. Un véritable soulagement pour un chien sportif !\"" },
+      ],
+      faq: [
+        { question: "Le bilan en ligne, c'est aussi bien qu'en présentiel ?", answer: "Oui. Le bilan se déroule en visio partout en France (depuis la Suisse, la Belgique ou ailleurs !). Le rendez-vous de 30/45 minutes est suivi d'une analyse complète, et tu reçois un document détaillé par mail, actionnable dès réception. La distance ne change rien à la rigueur du travail." },
+        { question: "Quel est le tarif d'un bilan nutrition pour plusieurs animaux ?", answer: "Pour chaque animal supplémentaire, une réduction de 10 euros est appliquée !" },
+        { question: 'Et si mon animal a des besoins spécifiques ?', answer: "C'est souvent dans ces situations que le bilan est le plus utile. Je travaille en lien avec ton vétérinaire traitant et je prends en compte les analyses existantes pour adapter mes recommandations. Je ne pose pas de diagnostic, mais je peux ajuster l'alimentation en fonction de la réalité médicale de ton animal." },
+        { question: 'Mon animal mange des croquettes du commerce le bilan est quand même utile ?', answer: "Absolument. La majorité des bilans que je réalise concernent des animaux nourris aux croquettes. L'objectif est de vérifier que ce que tu donnes correspond vraiment aux besoins réels de ton animal en termes d'énergie, de protéines, de minéraux. Les résultats sont souvent surprenants !" },
+        { question: 'Combien de temps dure le bilan et quand est-ce que je reçois les résultats ?', answer: "Le rendez-vous en visio dure 30/45 minutes. Après ça, je travaille sur l'analyse (calculs, comparaisons, recommandations). Tu reçois ton document complet par mail sous 5 jours ouvrés. Simple, sans surprise." },
+        { question: 'Quelle différence entre un nutritionniste animalier et une ASV référente en nutrition ?', answer: "Sur les réseaux, beaucoup de personnes se présentent comme \"nutritionniste\", y compris des commerciaux mandatés par une marque de petfood, alors que ce titre ne leur revient pas. En tant qu'ASV diplômée d'État avec 13 ans d'expérience clinique, j'apporte une lecture vétérinaire réelle : je lis des analyses sanguines, des comptes rendus, et je travaille en lien avec ton vétérinaire traitant. Indépendante de toute marque et de tout laboratoire, la nutrition de ton chien ou de ton chat est pensée dans le contexte global de sa santé, pas dans celui d'une gamme à vendre." },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
