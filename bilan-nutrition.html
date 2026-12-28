@@ -36,25 +36,27 @@
       <a href="accompagnement-professionnel.html">Accompagnement professionnel</a>
       <a href="a-propos.html">À propos</a>
       <a href="contact.html">Contact</a>
+      <a class="btn btn-primary menu-rdv" href="https://www.tobalgo.com/professionnels/aurelia-vetnurse" target="_blank" rel="noopener">Prendre rendez-vous</a>
     </nav>
   </div>
 </header>
 
-<section style="min-height:calc(100vh - 72px);display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(var(--overlay-photo),var(--overlay-photo)),url(assets/photos/bilan-hero-golden.jpg) center/cover;color:var(--brand-lavande)">
-  <div style="max-width:820px;padding:96px 24px;display:flex;flex-direction:column;align-items:center;gap:20px">
-    <span style="font:300 14px/1.4 var(--font-display);letter-spacing:0.14em;text-transform:uppercase;color:var(--brand-lavande)">🐾 Bilan nutritionnel personnalisé</span>
-    <h1 style="color:var(--brand-lavande)">Bilan nutrition pour chien et chat en ligne</h1>
-    <p style="font:italic 400 18px/1.6 var(--font-body);max-width:660px;margin:0">Tu cherches un nutritionniste pour ton chien ou ton chat ?<br>Je suis ASV (Auxiliaire spécialisée vétérinaire) formée en nutrition, basée à Thonon-les-Bains (Haute-Savoie), un profil paramédical vétérinaire, formé au terrain, indépendant de toute marque et de tout laboratoire.</p>
-    <p style="font:var(--type-small);max-width:660px;margin:0">Pas de gamme à te vendre, pas de commission derrière tes croquettes. Juste une analyse construite sur les besoins réels de ton animal, depuis n'importe où en France et dans les pays francophones.</p>
-    <div style="display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:8px">
-      <a class="btn btn-light" href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener">Appel découverte GRATUIT - Sans engagement</a>
-      <a class="btn btn-outline-light" href="#formules">Voir les formules</a>
+<section class="hero hero-bilan-nutrition">
+  <div class="hero-texte">
+    <span class="surtitre">🐾 Bilan nutritionnel personnalisé</span>
+    <h1>Bilan nutrition pour chien et chat en ligne</h1>
+    <p class="hero-accroche">Tu cherches un nutritionniste pour ton chien ou ton chat ?<br>Je suis ASV (Auxiliaire spécialisée vétérinaire) formée en nutrition, basée à Thonon-les-Bains (Haute-Savoie), un profil paramédical vétérinaire, formé au terrain, indépendant de toute marque et de tout laboratoire.</p>
+    <p>Pas de gamme à te vendre, pas de commission derrière tes croquettes. Juste une analyse construite sur les besoins réels de ton animal, depuis n'importe où en France et dans les pays francophones.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener">Appel découverte GRATUIT - Sans engagement</a>
+      <a class="btn btn-outline" href="#formules">Voir les formules</a>
     </div>
   </div>
+  <div class="hero-photo"><img src="assets/photos/bilan-hero-golden.jpg" alt="Golden retriever qui tient une croquette dans la gueule" fetchpriority="high"></div>
 </section>
 
-<section style="background:var(--brand-creme);padding:32px 24px">
-  <div style="max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:24px">
+<section class="atouts">
+  <div>
     <div style="display:flex;gap:14px;align-items:center"><svg class="icon" style="color:var(--brand-mauve)" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" /> <rect x="2" y="6" width="14" height="12" rx="2" /></svg><span style="font:400 16px/1.4 var(--font-body)">En ligne, partout en France et dans les pays francophones</span></div>
     <div style="display:flex;gap:14px;align-items:center"><svg class="icon" style="color:var(--brand-mauve)" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg><span style="font:400 16px/1.4 var(--font-body)">Indépendante de toute marque et de tout laboratoire</span></div>
     <div style="display:flex;gap:14px;align-items:center"><svg class="icon" style="color:var(--brand-mauve)" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <polyline points="12 6 12 12 16 14" /></svg><span style="font:400 16px/1.4 var(--font-body)">Ton bilan écrit sous 3 à 5 jours ouvrés</span></div>
@@ -62,24 +64,24 @@
   </div>
 </section>
 
-<section style="background:var(--white);padding:96px 24px">
+<section style="background:var(--white);padding:var(--bande) 24px">
   <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
     <div style="text-align:center;display:flex;flex-direction:column;gap:10px">
-      <h2 style="font:var(--type-h2);margin:0">C'est quoi concrètement ?</h2>
+      <h2 style="font:var(--type-h2);margin:0">C'est quoi concrètement ?</h2>
       <p style="font:var(--type-small);margin:0">Le bilan se déroule en 3 étapes simples.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px;align-items:center">
       <div style="overflow:hidden;aspect-ratio:4/3"><img class="zoom" src="assets/photos/bilan-etape-rdv-visio.jpg" alt="Aurélia Vetnurse en consultation nutritionnelle en visio avec une cliente" style="width:100%;height:100%;object-fit:cover;display:block"></div>
       <div style="display:flex;flex-direction:column;gap:14px">
-        <span style="font:300 64px/1 var(--font-display);color:var(--brand-poudre)">01</span>
+        <span class="etape">01</span>
         <h3 style="margin:0">Le rendez-vous (30/45 min)</h3>
         <p style="font:var(--type-small);margin:0">On échange sur le mode de vie de ton chien ou chat, sa santé, ses antécédents, son alimentation actuelle et tes objectifs.<br>Je suis entièrement disponible, aucun calcul en direct.</p>
       </div>
     </div>
     <div style="display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center">
       <div style="flex:1 1 340px;display:flex;flex-direction:column;gap:14px">
-        <span style="font:300 64px/1 var(--font-display);color:var(--brand-poudre)">02</span>
-        <h3 style="margin:0">L'analyse : le gros du travail</h3>
+        <span class="etape">02</span>
+        <h3 style="margin:0">L'analyse : le gros du travail</h3>
         <p style="font:var(--type-small);margin:0">Je calcule les besoins réels de ton chien ou chat et je les compare à ce que tu lui donnes.</p>
         <p style="font:var(--type-small);margin:0">Si ça matche → ration exacte.<br>Si ça ne matche pas → je fais toutes les recherches pour toi.</p>
       </div>
@@ -88,9 +90,9 @@
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px;align-items:center">
       <div style="overflow:hidden;aspect-ratio:4/3"><img class="zoom" src="assets/photos/bilan-etape-ecrit.jpg" alt="Chien Appenzeller heureux après un bilan nutritionnel personnalisé" style="width:100%;height:100%;object-fit:cover;display:block"></div>
       <div style="display:flex;flex-direction:column;gap:14px">
-        <span style="font:300 64px/1 var(--font-display);color:var(--brand-poudre)">03</span>
-        <h3 style="margin:0">Le bilan écrit : 3 volets</h3>
-        <p style="font:var(--type-small);margin:0">Tu reçois un document complet par mail : résumé du rendez-vous, calculs, et recommandations personnalisées (ration, quantités, ajustements).</p>
+        <span class="etape">03</span>
+        <h3 style="margin:0">Le bilan écrit : 3 volets</h3>
+        <p style="font:var(--type-small);margin:0">Tu reçois un document complet par mail : résumé du rendez-vous, calculs, et recommandations personnalisées (ration, quantités, ajustements).</p>
         <p style="font:var(--type-small);margin:0">Le résultat est envoyé entre 3 et 5 jours ouvrés.<br>Si tu as choisi le bilan + suivi, je reste disponible jusqu'au rendez-vous de suivi un mois après.</p>
       </div>
     </div>
@@ -104,7 +106,7 @@
   </div>
 </section>
 
-<section style="background:var(--brand-creme);padding:96px 24px">
+<section style="background:var(--brand-creme);padding:var(--bande) 24px">
   <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
     <h2 style="font:var(--type-h2);margin:0;text-align:center">Ce bilan est fait pour toi si …</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px">
@@ -138,7 +140,7 @@
   <div style="max-width:820px;margin:0 auto;display:flex;gap:28px;align-items:center;flex-wrap:wrap">
     <img src="assets/photos/aurelia-portrait-web.jpg" alt="Aurélia Vetnurse" style="width:120px;height:120px;object-fit:cover;object-position:center 30%;display:block;flex:none">
     <div style="flex:1 1 320px;display:flex;flex-direction:column;gap:10px">
-      <span style="font:300 13px/1.4 var(--font-display);letter-spacing:0.14em;text-transform:uppercase;color:var(--brand-mauve)">Aurélia Vetnurse, ASV en Haute-Savoie</span>
+      <span class="surtitre">Aurélia Vetnurse, ASV en Haute-Savoie</span>
       <p style="font:500 20px/1.4 var(--font-display);margin:0">13 ans au plus près des animaux et des humains qui veulent bien faire.</p>
       <p style="font:400 16px/1.5 var(--font-body);margin:0;color:var(--fg-2)">ASV diplômée d'État, entre la clinique vétérinaire, l'urgence téléphonique et le conseil terrain.</p>
     </div>
@@ -146,51 +148,55 @@
   </div>
 </section>
 
-<section id="formules" style="background:var(--brand-lavande);padding:96px 24px;scroll-margin-top:72px">
+<section id="formules" style="background:var(--brand-lavande);padding:var(--bande) 24px;scroll-margin-top:72px">
   <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
     <h2 style="font:var(--type-h2);margin:0 0 12px;text-align:center;text-wrap:balance">Choisis la formule la plus adaptée à ton animal.</h2>
     <div style="background:var(--brand-mauve);color:var(--white);padding:32px 36px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap">
       <div style="display:flex;flex-direction:column;gap:8px;flex:1 1 320px">
-        <span style="font:300 13px/1 var(--font-display);letter-spacing:0.14em;text-transform:uppercase">Appel Gratuit · 15 min · Téléphone</span>
+        <span class="surtitre">Appel Gratuit · 15 min · Téléphone</span>
         <h3 style="color:var(--white);margin:0">Définir si je peux t'aider, et comment.</h3>
       </div>
       <a class="btn btn-light" href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener" style="flex:none">Appel découverte GRATUIT - Sans engagement</a>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px 16px;padding-top:12px">
+    <div class="formules">
       
-        <div class="lift" style="position:relative;background:var(--white);padding:28px 24px;display:flex;flex-direction:column;gap:14px">
+        <div class="lift formule">
           <h4 style="font:600 18px/1.3 var(--font-display);margin:0">Bilan</h4>
-          <span style="font:500 40px/1 var(--font-display);color:var(--brand-mauve)">60 €</span>
+          <span style="font:500 40px/1 var(--font-display);color:var(--brand-mauve)">60 €</span>
           <span style="font:400 14px/1.4 var(--font-body);color:var(--fg-3)">45 min · Visio ou domicile</span>
           <p style="font:400 15px/1.5 var(--font-body);margin:0;padding-top:14px;border-top:1px solid var(--mauve-200)">Analyse complète</p>
             <span style="display:flex;gap:8px;align-items:center;font:400 14px/1.4 var(--font-body)"><svg class="icon" style="color:var(--brand-mauve)" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m9 12 2 2 4-4" /></svg>Documents personnalisés</span>
+            <a class="btn btn-outline" href="https://www.tobalgo.com/professionnels/aurelia-vetnurse" target="_blank" rel="noopener" aria-label="Réserver : Bilan">Réserver</a>
         </div>
-        <div class="lift" style="position:relative;background:var(--white);padding:28px 24px;display:flex;flex-direction:column;gap:14px">
+        <div class="lift formule formule-star">
           <div style="position:absolute;top:-12px;left:12px;white-space:nowrap"><span class="badge badge-mauve">Formule la plus recommandée</span></div>
           <h4 style="font:600 18px/1.3 var(--font-display);margin:0">Bilan + Suivi</h4>
-          <span style="font:500 40px/1 var(--font-display);color:var(--brand-mauve)">80 €</span>
+          <span style="font:500 40px/1 var(--font-display);color:var(--brand-mauve)">80 €</span>
           <span style="font:400 14px/1.4 var(--font-body);color:var(--fg-3)">45 + 20 min · Visio ou domicile</span>
           <p style="font:400 15px/1.5 var(--font-body);margin:0;padding-top:14px;border-top:1px solid var(--mauve-200)">Analyse complète + ajustements</p>
             <span style="display:flex;gap:8px;align-items:center;font:400 14px/1.4 var(--font-body)"><svg class="icon" style="color:var(--brand-mauve)" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m9 12 2 2 4-4" /></svg>Documents personnalisés</span>
             <span style="display:flex;gap:8px;align-items:center;font:400 14px/1.4 var(--font-body)"><svg class="icon" style="color:var(--brand-mauve)" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m9 12 2 2 4-4" /></svg>Suivi</span>
+            <a class="btn btn-primary" href="https://www.tobalgo.com/professionnels/aurelia-vetnurse" target="_blank" rel="noopener" aria-label="Réserver : Bilan + Suivi">Réserver</a>
         </div>
-        <div class="lift" style="position:relative;background:var(--white);padding:28px 24px;display:flex;flex-direction:column;gap:14px">
+        <div class="lift formule">
           <h4 style="font:600 18px/1.3 var(--font-display);margin:0">Reco Express</h4>
-          <span style="font:500 40px/1 var(--font-display);color:var(--brand-mauve)">25 €</span>
+          <span style="font:500 40px/1 var(--font-display);color:var(--brand-mauve)">25 €</span>
           <span style="font:400 14px/1.4 var(--font-body);color:var(--fg-3)">Écrit</span>
           <p style="font:400 15px/1.5 var(--font-body);margin:0;padding-top:14px;border-top:1px solid var(--mauve-200)">Analyse rapide de l'alimentation actuelle</p>
             <span style="display:flex;gap:8px;align-items:center;font:400 14px/1.4 var(--font-body)"><svg class="icon" style="color:var(--brand-mauve)" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m9 12 2 2 4-4" /></svg>Documents personnalisés</span>
+            <a class="btn btn-outline" href="https://docs.google.com/forms/d/e/1FAIpQLSf6rYlGV3maQJQ8dbYeDnnfSNA3h2el7lA4wlU55iP2pnZTbw/viewform" target="_blank" rel="noopener" aria-label="Remplir le formulaire : Reco Express">Remplir le formulaire</a>
         </div>
-        <div class="lift" style="position:relative;background:var(--white);padding:28px 24px;display:flex;flex-direction:column;gap:14px">
+        <div class="lift formule">
           <h4 style="font:600 18px/1.3 var(--font-display);margin:0">Suivi</h4>
-          <span style="font:500 40px/1 var(--font-display);color:var(--brand-mauve)">40 €</span>
+          <span style="font:500 40px/1 var(--font-display);color:var(--brand-mauve)">40 €</span>
           <span style="font:400 14px/1.4 var(--font-body);color:var(--fg-3)">20 min · Visio</span>
           <p style="font:400 15px/1.5 var(--font-body);margin:0;padding-top:14px;border-top:1px solid var(--mauve-200)">Ajuster la ration / répondre aux questions</p>
             <span style="display:flex;gap:8px;align-items:center;font:400 14px/1.4 var(--font-body)"><svg class="icon" style="color:var(--brand-mauve)" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m9 12 2 2 4-4" /></svg>Documents personnalisés</span>
+            <a class="btn btn-outline" href="https://www.tobalgo.com/professionnels/aurelia-vetnurse" target="_blank" rel="noopener" aria-label="Réserver : Suivi">Réserver</a>
         </div>
       
     </div>
-    <p style="font:var(--type-small);margin:0;text-align:center">🐾 Pour chaque animal supplémentaire, une réduction de 10 euros est appliquée !</p>
+    <p style="font:var(--type-small);margin:0;text-align:center">🐾 Pour chaque animal supplémentaire, une réduction de 10 euros est appliquée !</p>
     <div id="reserver" style="background:var(--white);padding:32px 36px;display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;scroll-margin-top:120px">
       <div style="display:flex;flex-direction:column;align-items:flex-start;gap:12px;flex:1 1 320px">
         <img src="assets/logos/tobalgo-logo.webp" alt="Tobalgo" width="150" height="67" style="display:block">
@@ -206,27 +212,27 @@
   </div>
 </section>
 
-<section style="background:var(--white);padding:96px 24px 48px">
+<section id="temoignages" style="background:var(--white);padding:var(--bande) 24px 48px;scroll-margin-top:72px">
   <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
     <div style="text-align:center;display:flex;flex-direction:column;gap:10px">
-      <h2 style="font:var(--type-h2);margin:0">Ils ont fait le bilan, ils en parlent mieux que moi !</h2>
-      <p style="font:italic 400 15px/1.6 var(--font-body);margin:0">Tous les témoignages sont à retrouver sur la page Instagram !</p>
+      <h2 style="font:var(--type-h2);margin:0">Ils ont fait le bilan, ils en parlent mieux que moi !</h2>
+      <p style="font:italic 400 15px/1.6 var(--font-body);margin:0">Tous les témoignages sont à retrouver sur la page Instagram !</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px">
+    <div class="avis-grille">
       
-        <div style="background:var(--brand-lavande);padding:32px 28px;display:flex;flex-direction:column;gap:16px">
+        <div class="avis avis-lavande">
           <span style="font:400 15px/1 var(--font-body)">⭐⭐⭐⭐⭐</span>
-          <p style="font:italic 400 16px/1.6 var(--font-body);margin:0;flex:1">"Un grand merci à Aurélia pour son accompagnement personnalisé ! Grâce à son bilan nutritionnel, j'ai enfin compris comment équilibrer l'alimentation de mon chien Rocky. On a adapté ses rations et depuis, il est en pleine forme et même son poids est parfait !"</p>
+          <p style="font:italic 400 16px/1.6 var(--font-body);margin:0;flex:1">"Un grand merci à Aurélia pour son accompagnement personnalisé ! Grâce à son bilan nutritionnel, j'ai enfin compris comment équilibrer l'alimentation de mon chien Rocky. On a adapté ses rations et depuis, il est en pleine forme et même son poids est parfait !"</p>
           <span style="font:600 15px/1.3 var(--font-display)">Julie, propriétaire de Rocky</span>
         </div>
-        <div style="background:var(--brand-lavande);padding:32px 28px;display:flex;flex-direction:column;gap:16px">
+        <div class="avis avis-lavande">
           <span style="font:400 15px/1 var(--font-body)">⭐⭐⭐⭐⭐</span>
           <p style="font:italic 400 16px/1.6 var(--font-body);margin:0;flex:1">"J'ai fait un bilan nutritionnel pour Uma à la suite d'une sensibilité digestive. Aurélia a su me rassurer et a répondu à toutes mes questions. Uma n'a plus de douleurs digestives grâce à sa nouvelle alimentation, c'est un soulagement énorme."</p>
           <span style="font:600 15px/1.3 var(--font-display)">Clara, propriétaire d'Uma</span>
         </div>
-        <div style="background:var(--brand-lavande);padding:32px 28px;display:flex;flex-direction:column;gap:16px">
+        <div class="avis avis-lavande">
           <span style="font:400 15px/1 var(--font-body)">⭐⭐⭐⭐⭐</span>
-          <p style="font:italic 400 16px/1.6 var(--font-body);margin:0;flex:1">"J'ai consulté Aurélia pour la nutrition de Sira qui présentait des soucis de locomotion. Après une analyse concrète, il s'avérait que ses croquettes manquaient de protéines. Depuis le changement d'alimentation, son état général s'est nettement amélioré. Un véritable soulagement pour un chien sportif !"</p>
+          <p style="font:italic 400 16px/1.6 var(--font-body);margin:0;flex:1">"J'ai consulté Aurélia pour la nutrition de Sira qui présentait des soucis de locomotion. Après une analyse concrète, il s'avérait que ses croquettes manquaient de protéines. Depuis le changement d'alimentation, son état général s'est nettement amélioré. Un véritable soulagement pour un chien sportif !"</p>
           <span style="font:600 15px/1.3 var(--font-display)">Cécile, propriétaire de Sira</span>
         </div>
       
@@ -274,48 +280,48 @@
 
 <dialog class="visionneuse" aria-label="Témoignage agrandi"><img src="" alt="Témoignage client en story Instagram"></dialog>
 
-<section style="background:var(--brand-poudre);padding:96px 24px">
+<section style="background:var(--entete-rose);padding:var(--bande) 24px">
   <div style="max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:48px">
-    <div style="display:flex;flex-direction:column;gap:14px">
+    <div class="faq-titre">
       <h2 style="font:var(--type-h2);margin:0">Questions fréquentes avant bilan</h2>
-      <p style="font:var(--type-small);margin:0">Tu te demande si ce bilan est vraiment fait pour ton animal ? Je réponds à tes doutes les plus courants !</p>
+      <p style="font:var(--type-small);margin:0">Tu te demandes si ce bilan est vraiment fait pour ton animal ? Je réponds à tes doutes les plus courants !</p>
     </div>
     <div class="faq">
       <details name="faq" open>
-        <summary><span>Le bilan en ligne, c'est aussi bien qu'en présentiel ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
+        <summary><span>Le bilan en ligne, c'est aussi bien qu'en présentiel ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
         <div>Oui. Le bilan se déroule en visio partout en France (depuis la Suisse, la Belgique ou ailleurs !). Le rendez-vous de 30/45 minutes est suivi d'une analyse complète, et tu reçois un document détaillé par mail, actionnable dès réception. La distance ne change rien à la rigueur du travail.</div>
       </details>
       <details name="faq">
-        <summary><span>Quel est le tarif d'un bilan nutrition pour plusieurs animaux ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
-        <div>Pour chaque animal supplémentaire, une réduction de 10 euros est appliquée !</div>
+        <summary><span>Quel est le tarif d'un bilan nutrition pour plusieurs animaux ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
+        <div>Pour chaque animal supplémentaire, une réduction de 10 euros est appliquée !</div>
       </details>
       <details name="faq">
-        <summary><span>Et si mon animal a des besoins spécifiques ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
+        <summary><span>Et si mon animal a des besoins spécifiques ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
         <div>C'est souvent dans ces situations que le bilan est le plus utile. Je travaille en lien avec ton vétérinaire traitant et je prends en compte les analyses existantes pour adapter mes recommandations. Je ne pose pas de diagnostic, mais je peux ajuster l'alimentation en fonction de la réalité médicale de ton animal.</div>
       </details>
       <details name="faq">
-        <summary><span>Mon animal mange des croquettes du commerce le bilan est quand même utile ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
-        <div>Absolument. La majorité des bilans que je réalise concernent des animaux nourris aux croquettes. L'objectif est de vérifier que ce que tu donnes correspond vraiment aux besoins réels de ton animal en termes d'énergie, de protéines, de minéraux. Les résultats sont souvent surprenants !</div>
+        <summary><span>Mon animal mange des croquettes du commerce le bilan est quand même utile ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
+        <div>Absolument. La majorité des bilans que je réalise concernent des animaux nourris aux croquettes. L'objectif est de vérifier que ce que tu donnes correspond vraiment aux besoins réels de ton animal en termes d'énergie, de protéines, de minéraux. Les résultats sont souvent surprenants !</div>
       </details>
       <details name="faq">
-        <summary><span>Combien de temps dure le bilan et quand est-ce que je reçois les résultats ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
+        <summary><span>Combien de temps dure le bilan et quand est-ce que je reçois les résultats ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
         <div>Le rendez-vous en visio dure 30/45 minutes. Après ça, je travaille sur l'analyse (calculs, comparaisons, recommandations). Tu reçois ton document complet par mail sous 5 jours ouvrés. Simple, sans surprise.</div>
       </details>
       <details name="faq">
-        <summary><span>Quelle différence entre un nutritionniste animalier et une ASV référente en nutrition ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
-        <div>Sur les réseaux, beaucoup de personnes se présentent comme "nutritionniste", y compris des commerciaux mandatés par une marque de petfood, alors que ce titre ne leur revient pas. En tant qu'ASV diplômée d'État avec 13 ans d'expérience clinique, j'apporte une lecture vétérinaire réelle : je lis des analyses sanguines, des comptes rendus, et je travaille en lien avec ton vétérinaire traitant. Indépendante de toute marque et de tout laboratoire, la nutrition de ton chien ou de ton chat est pensée dans le contexte global de sa santé, pas dans celui d'une gamme à vendre.</div>
+        <summary><span>Quelle différence entre un nutritionniste animalier et une ASV référente en nutrition ?</span><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg><svg class="icon icon-moins" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /></svg></summary>
+        <div>Sur les réseaux, beaucoup de personnes se présentent comme "nutritionniste", y compris des commerciaux mandatés par une marque de petfood, alors que ce titre ne leur revient pas. En tant qu'ASV diplômée d'État avec 13 ans d'expérience clinique, j'apporte une lecture vétérinaire réelle : je lis des analyses sanguines, des comptes rendus, et je travaille en lien avec ton vétérinaire traitant. Indépendante de toute marque et de tout laboratoire, la nutrition de ton chien ou de ton chat est pensée dans le contexte global de sa santé, pas dans celui d'une gamme à vendre.</div>
       </details>
     </div>
   </div>
 </section>
 
-<section style="background:var(--white);padding:96px 24px">
+<section style="background:var(--white);padding:var(--bande) 24px">
   <div style="max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:48px;align-items:center">
     <img src="assets/photos/ebook-envers-gamelle.jpg" alt="Smartphone affichant les ressources d'Aurélia Vetnurse, ebooks et conseils nutrition canine et féline" style="width:100%;max-width:360px;display:block;justify-self:center">
     <div style="display:flex;flex-direction:column;gap:14px">
-      <h3 style="margin:0">Pas encore prêt(e) pour un bilan complet ?</h3>
-      <p style="font:var(--type-small);margin:0">Pas de problème.<br>Je propose aussi :<br>Des <b>ebooks pédagogiques</b> pour mieux comprendre l'alimentation de ton chien ou chat, à ton rythme.<br>Une <b>Reco Express</b> pour un avis professionnel rapide, sans engagement long.</p>
-      <p style="font:var(--type-small);margin:0">Et si un jour tu ressens le besoin d'aller plus loin, le bilan reste toujours disponible !</p>
+      <h3 style="margin:0">Pas encore prêt(e) pour un bilan complet ?</h3>
+      <p style="font:var(--type-small);margin:0">Pas de problème.<br>Je propose aussi :<br>Des <b>ebooks pédagogiques</b> pour mieux comprendre l'alimentation de ton chien ou chat, à ton rythme.<br>Une <b>Reco Express</b> pour un avis professionnel rapide, sans engagement long.</p>
+      <p style="font:var(--type-small);margin:0">Et si un jour tu ressens le besoin d'aller plus loin, le bilan reste toujours disponible !</p>
       <div style="display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:8px">
         <a class="btn btn-primary" href="https://payhip.com/AureliaVetnurse" target="_blank" rel="noopener">Découvrir les Ebooks</a>
         <a class="btn btn-outline" href="https://docs.google.com/forms/d/e/1FAIpQLSf6rYlGV3maQJQ8dbYeDnnfSNA3h2el7lA4wlU55iP2pnZTbw/viewform" target="_blank" rel="noopener">Formulaire Reco Express</a>
@@ -324,7 +330,7 @@
   </div>
 </section>
 
-<section style="background:linear-gradient(var(--overlay-mauve),var(--overlay-mauve)),url(assets/photos/truffe-gros-plan.jpg) center/cover;background-color:var(--brand-mauve);color:var(--white);padding:112px 24px;text-align:center">
+<section style="background:linear-gradient(var(--overlay-mauve),var(--overlay-mauve)),url(assets/photos/truffe-gros-plan.jpg) center/cover;background-color:var(--brand-mauve);color:var(--white);padding:var(--bande) 24px;text-align:center">
   <div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:20px">
     <h2 style="font:var(--type-h2);color:var(--white);margin:0">Appel découverte GRATUIT - Sans engagement</h2>
     <p style="font:var(--type-small);margin:0">Définir si je peux t'aider, et comment.</p>
@@ -340,7 +346,7 @@
   <div class="pied-contenu">
     <div class="pied-colonnes">
       <div class="pied-presentation">
-        <a href="index.html"><img src="assets/logo/logo-aurelia-vetnurse-lockup.svg" alt="Aurélia Vetnurse, nutrition et premiers secours"></a>
+        <a href="index.html" class="entete-logo"><img src="assets/logo/logo-aurelia-vetnurse-embleme.svg" alt="" width="64" height="64"><span><strong>Aurélia Vetnurse</strong><small>Nutrition et premiers secours</small></span></a>
         <p>Nutrition, premiers secours et prévention santé du chien et du chat. Basée à Thonon-les-Bains (Haute-Savoie), en ligne pour la France, la Suisse romande et la Belgique.</p>
         <a href="https://www.instagram.com/aurelia.vetnurse/" target="_blank" rel="noopener" class="pied-instagram" aria-label="Instagram"><svg class="icon" style="color:var(--brand-mauve)" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
       </div>

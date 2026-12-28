@@ -36,24 +36,26 @@
       <a href="accompagnement-professionnel.html" class="actif">Accompagnement professionnel</a>
       <a href="a-propos.html">À propos</a>
       <a href="contact.html">Contact</a>
+      <a class="btn btn-primary menu-rdv" href="https://www.tobalgo.com/professionnels/aurelia-vetnurse" target="_blank" rel="noopener">Prendre rendez-vous</a>
     </nav>
   </div>
 </header>
 
-<section style="min-height:78vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(var(--overlay-photo),var(--overlay-photo)),url(assets/photos/ap-hero-reunion.jpg) center/cover;color:var(--brand-lavande)">
-  <div style="max-width:860px;padding:96px 24px;display:flex;flex-direction:column;align-items:center;gap:20px">
-    <span style="font:300 14px/1.4 var(--font-display);letter-spacing:0.14em;text-transform:uppercase;color:var(--brand-lavande)">Expertise indépendante</span>
-    <h1 style="color:var(--brand-lavande)">Accompagnement professionnel en nutrition et santé animale</h1>
-    <div style="display:flex;flex-direction:column;gap:10px;max-width:680px">
-      <p style="font:var(--type-small);margin:0;text-wrap:pretty">Tu travailles dans le milieu animalier. Tu crées des contenus, tu formes, tu vends, tu conseilles.</p>
-      <p style="font:italic 400 20px/1.5 var(--font-display);margin:0">Et tu sais que dans ce secteur, chaque mot compte.</p>
-      <p style="font:var(--type-small);margin:0;text-wrap:pretty">Une allégation imprécise, une simplification excessive, un discours mal calibré, et c'est ta crédibilité qui vacille.</p>
-      <p style="font:var(--type-small);margin:0;text-wrap:pretty">J'interviens comme experte indépendante en nutrition animale pour t'aider à tenir un discours juste, rigoureux et accessible.</p>
+<section class="hero hero-accompagnement-professionnel">
+  <div class="hero-texte">
+    <span class="surtitre">Expertise indépendante</span>
+    <h1>Accompagnement professionnel en nutrition et santé animale</h1>
+    <div class="hero-paragraphes">
+      <p>Tu travailles dans le milieu animalier. Tu crées des contenus, tu formes, tu vends, tu conseilles.</p>
+      <p class="hero-accroche">Et tu sais que dans ce secteur, chaque mot compte.</p>
+      <p>Une allégation imprécise, une simplification excessive, un discours mal calibré, et c'est ta crédibilité qui vacille.</p>
+      <p>J'interviens comme experte indépendante en nutrition animale pour t'aider à tenir un discours juste, rigoureux et accessible.</p>
     </div>
-    <div style="display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:8px;white-space:nowrap">
-      <a class="btn btn-light" href="#prestations">Voir mes prestations</a>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#prestations">Voir mes prestations</a>
     </div>
   </div>
+  <div class="hero-photo"><img src="assets/photos/ap-hero-reunion.jpg" alt="Réunion de travail autour d'une table" fetchpriority="high"></div>
 </section>
 
 <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));background:var(--white)">
@@ -87,11 +89,11 @@
   </div>
 </section>
 
-<section style="background:var(--brand-lavande);padding:96px 24px">
+<section style="background:var(--brand-lavande);padding:var(--bande) 24px">
   <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
     <div style="text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center">
       <h2 style="font:var(--type-h2);margin:0">Mes interventions</h2>
-      <p style="font:var(--type-small);margin:0;max-width:680px;text-wrap:pretty">Un seul fil rouge : la santé du chien et du chat, de la nutrition aux premiers secours en passant par la prévention (stérilisation, vaccination, compléments alimentaires, arrivée d'un chiot…), avec le même regard indépendant. Seul le format change, selon ton projet.</p>
+      <p style="font:var(--type-small);margin:0;max-width:680px;text-wrap:pretty">Un seul fil rouge : la santé du chien et du chat, de la nutrition aux premiers secours en passant par la prévention (stérilisation, vaccination, compléments alimentaires, arrivée d'un chiot…), avec le même regard indépendant. Seul le format change, selon ton projet.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:20px">
       
@@ -128,7 +130,7 @@
   </div>
 </section>
 
-<section style="background:var(--white);padding:96px 24px">
+<section style="background:var(--white);padding:var(--bande) 24px">
   <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
     <div style="text-align:center;display:flex;flex-direction:column;gap:10px">
       <h2 style="font:var(--type-h2);margin:0">Ces entreprises qui me font confiance …</h2>
@@ -153,7 +155,7 @@
       
     </div>
     <h3 style="margin:24px 0 0;text-align:center">Presse, conférences et contenus</h3>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px">
+    <div class="presse">
       
         <figure style="margin:0;display:flex;flex-direction:column;gap:12px">
           <div style="overflow:hidden;aspect-ratio:4/5;background:var(--brand-lavande)"><img class="zoom" src="assets/photos/ap-batard-couverture.jpg" alt="Magazine Bâtard #12" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block"></div>
@@ -166,14 +168,14 @@
           <div style="overflow:hidden;aspect-ratio:4/5;background:var(--brand-lavande)"><img class="zoom" src="assets/photos/ap-magazine-expert.jpg" alt="Magazine Pattounes" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block"></div>
           <figcaption style="display:flex;flex-direction:column;gap:4px">
             <span style="font:600 17px/1.3 var(--font-display)">Magazine Pattounes</span>
-            <span style="font:400 15px/1.5 var(--font-body);color:var(--fg-2)">« Le mot de l'expert » : encart nutrition « Derrière les petites habitudes ».</span>
+            <span style="font:400 15px/1.5 var(--font-body);color:var(--fg-2)">« Le mot de l'expert » : encart nutrition « Derrière les petites habitudes ».</span>
           </figcaption>
         </figure>
         <figure style="margin:0;display:flex;flex-direction:column;gap:12px">
           <div style="overflow:hidden;aspect-ratio:4/5;background:var(--brand-lavande)"><img class="zoom" src="assets/photos/ap-masterclass-canicross.jpg" alt="Masterclass Canicross Academy" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block"></div>
           <figcaption style="display:flex;flex-direction:column;gap:4px">
             <span style="font:600 17px/1.3 var(--font-display)">Masterclass Canicross Academy</span>
-            <span style="font:400 15px/1.5 var(--font-body);color:var(--fg-2)">« Nutrition du chien sportif » : ce que dit la science pour nourrir un chien qui court.</span>
+            <span style="font:400 15px/1.5 var(--font-body);color:var(--fg-2)">« Nutrition du chien sportif » : ce que dit la science pour nourrir un chien qui court.</span>
           </figcaption>
         </figure>
         <figure style="margin:0;display:flex;flex-direction:column;gap:12px">
@@ -186,7 +188,7 @@
         <figure style="margin:0;display:flex;flex-direction:column;gap:12px">
           <div style="overflow:hidden;aspect-ratio:4/5;background:var(--brand-lavande)"><img class="zoom" src="assets/photos/ap-conference-nutrition.jpg" alt="Conférence « Les bases de la nutrition »" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:88% center;display:block"></div>
           <figcaption style="display:flex;flex-direction:column;gap:4px">
-            <span style="font:600 17px/1.3 var(--font-display)">Conférence « Les bases de la nutrition »</span>
+            <span style="font:600 17px/1.3 var(--font-display)">Conférence « Les bases de la nutrition »</span>
             <span style="font:400 15px/1.5 var(--font-body);color:var(--fg-2)">Intervention auprès du grand public.</span>
           </figcaption>
         </figure>
@@ -204,8 +206,8 @@
 
 <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));background:var(--brand-creme)">
   <div style="padding:80px 48px;display:flex;flex-direction:column;justify-content:center;gap:20px;max-width:600px;justify-self:end">
-    <span style="font:300 14px/1.4 var(--font-display);letter-spacing:0.14em;text-transform:uppercase;color:var(--brand-mauve)">Projets en construction</span>
-    <h2 style="font:var(--type-h2);margin:0">Tu lances ta marque ou ton produit ?</h2>
+    <span class="surtitre">Projets en construction</span>
+    <h2 style="font:var(--type-h2);margin:0">Tu lances ta marque ou ton produit ?</h2>
     <p style="font:var(--type-small);margin:0">Je t'accompagne dès la conception, pour que ton produit soit cohérent sur le plan nutritionnel et que ton discours soit juste avant même le lancement.</p>
     <div style="display:flex;flex-direction:column;gap:12px">
       
@@ -216,14 +218,14 @@
     </div>
     <div style="background:var(--white);padding:18px 20px;display:flex;flex-direction:column;gap:6px">
       <span style="font:600 15px/1.3 var(--font-display);color:var(--brand-mauve)">En ce moment</span>
-      <p style="font:400 16px/1.6 var(--font-body);margin:0">J'accompagne une personne qui crée sa marque de glaces pour chiens : regard sur les recettes, création du produit et allégations du packaging.</p>
+      <p style="font:400 16px/1.6 var(--font-body);margin:0">J'accompagne une personne qui crée sa marque de glaces pour chiens : regard sur les recettes, création du produit et allégations du packaging.</p>
     </div>
     <div style="white-space:nowrap"><a class="btn btn-primary" href="mailto:aurelia.vetnurse@gmail.com?subject=Projet%20en%20construction"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>Parle-moi de ton projet</a></div>
   </div>
   <img src="assets/photos/ap-golden-ordinateur.jpg" alt="Golden retriever allongé sur un lit à côté d'un ordinateur portable" loading="lazy" style="width:100%;height:100%;min-height:480px;max-height:760px;object-fit:cover;object-position:center 45%;display:block">
 </section>
 
-<section id="prestations" style="background:var(--white);padding:96px 24px;scroll-margin-top:72px">
+<section id="prestations" style="background:var(--white);padding:var(--bande) 24px;scroll-margin-top:72px">
   <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
     <div style="text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center">
       <h2 style="font:var(--type-h2);margin:0">Mes prestations B2B à la carte</h2>
@@ -239,7 +241,7 @@
             <span>≈ 1000 mots</span>
             <span>Prêt à publier</span>
           </div>
-          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">100 €</span>
+          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">100 €</span>
         </div>
         <div class="lift" style="background:var(--brand-lavande);padding:28px 22px;display:flex;flex-direction:column;gap:14px">
           <span style="width:48px;height:48px;border-radius:25px;background:var(--white);display:flex;align-items:center;justify-content:center"><svg class="icon" style="color:var(--brand-mauve)" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14" /> <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg></span>
@@ -249,7 +251,7 @@
             <span>≈ 2000/3000 mots</span>
             <span>Prêt à publier</span>
           </div>
-          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">200 €</span>
+          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">200 €</span>
         </div>
         <div class="lift" style="background:var(--brand-lavande);padding:28px 22px;display:flex;flex-direction:column;gap:14px">
           <span style="width:48px;height:48px;border-radius:25px;background:var(--white);display:flex;align-items:center;justify-content:center"><svg class="icon" style="color:var(--brand-mauve)" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></svg></span>
@@ -259,7 +261,7 @@
             <span>1 fiche produit</span>
             <span>Compte rendu écrit</span>
           </div>
-          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">150 €</span>
+          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">150 €</span>
         </div>
         <div class="lift" style="background:var(--brand-lavande);padding:28px 22px;display:flex;flex-direction:column;gap:14px">
           <span style="width:48px;height:48px;border-radius:25px;background:var(--white);display:flex;align-items:center;justify-content:center"><svg class="icon" style="color:var(--brand-mauve)" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /> <path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></svg></span>
@@ -269,7 +271,7 @@
             <span>Par fiche</span>
             <span>Prêt à partager</span>
           </div>
-          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">250 €</span>
+          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">250 €</span>
         </div>
         <div class="lift" style="background:var(--brand-lavande);padding:28px 22px;display:flex;flex-direction:column;gap:14px">
           <span style="width:48px;height:48px;border-radius:25px;background:var(--white);display:flex;align-items:center;justify-content:center"><svg class="icon" style="color:var(--brand-mauve)" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg></span>
@@ -279,7 +281,7 @@
             <span>1/2 journée</span>
             <span>Intervention sur place</span>
           </div>
-          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">400 € + frais</span>
+          <span style="font:500 26px/1 var(--font-display);color:var(--brand-mauve)">400 € + frais</span>
         </div>
       
     </div>
@@ -287,12 +289,12 @@
   </div>
 </section>
 
-<section style="background:var(--brand-poudre);padding:88px 24px">
+<section style="background:var(--entete-rose);padding:var(--bande) 24px">
   <div style="max-width:1040px;margin:0 auto;display:flex;gap:48px;align-items:center;justify-content:space-between;flex-wrap:wrap">
     <h2 style="font:var(--type-h2);margin:0;flex:1 1 320px">Des accompagnements sur mesure</h2>
     <div style="display:flex;flex-direction:column;gap:20px;flex:1 1 420px">
       <p style="font:var(--type-small);margin:0">Chaque projet est différent, en termes de périmètre, de durée et d'objectifs. On en discute ensemble lors d'un premier échange, sans engagement.</p>
-      <div style="white-space:nowrap"><a class="btn btn-primary" href="mailto:aurelia.vetnurse@gmail.com?subject=Accompagnement%20professionnel"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>On en discute ? 📲</a></div>
+      <div style="white-space:nowrap"><a class="btn btn-primary" href="mailto:aurelia.vetnurse@gmail.com?subject=Accompagnement%20professionnel"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>On en discute ? 📲</a></div>
     </div>
   </div>
 </section>
@@ -308,7 +310,7 @@
         </div>
         <div style="display:flex;flex-direction:column;gap:4px;padding-left:18px;border-left:1px solid var(--brand-poudre)">
           <span style="font:600 18px/1.3 var(--font-display)">Un regard indépendant</span>
-          <p style="font:400 16px/1.55 var(--font-body);margin:0">Je ne suis rattachée à aucune marque, aucun lobby, aucun dogme alimentaire. Et ça le restera !</p>
+          <p style="font:400 16px/1.55 var(--font-body);margin:0">Je ne suis rattachée à aucune marque, aucun lobby, aucun dogme alimentaire. Et ça le restera !</p>
         </div>
         <div style="display:flex;flex-direction:column;gap:4px;padding-left:18px;border-left:1px solid var(--brand-poudre)">
           <span style="font:600 18px/1.3 var(--font-display)">Une approche pédagogique</span>
@@ -329,7 +331,7 @@
   <div class="pied-contenu">
     <div class="pied-colonnes">
       <div class="pied-presentation">
-        <a href="index.html"><img src="assets/logo/logo-aurelia-vetnurse-lockup.svg" alt="Aurélia Vetnurse, nutrition et premiers secours"></a>
+        <a href="index.html" class="entete-logo"><img src="assets/logo/logo-aurelia-vetnurse-embleme.svg" alt="" width="64" height="64"><span><strong>Aurélia Vetnurse</strong><small>Nutrition et premiers secours</small></span></a>
         <p>Nutrition, premiers secours et prévention santé du chien et du chat. Basée à Thonon-les-Bains (Haute-Savoie), en ligne pour la France, la Suisse romande et la Belgique.</p>
         <a href="https://www.instagram.com/aurelia.vetnurse/" target="_blank" rel="noopener" class="pied-instagram" aria-label="Instagram"><svg class="icon" style="color:var(--brand-mauve)" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
       </div>

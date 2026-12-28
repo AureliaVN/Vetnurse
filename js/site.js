@@ -6,6 +6,17 @@ boutonMenu.addEventListener('click', () => {
   boutonMenu.setAttribute('aria-expanded', ouvert);
 });
 
+// L'en-tête se réduit dès qu'on descend dans la page
+const entete = document.querySelector('.entete');
+const barre = document.querySelector('.barre-mobile');
+const reduire = () => {
+  entete.classList.toggle('reduit', scrollY > 60);
+  // Sur mobile, la barre du bas attend que les boutons du haut de page soient passés
+  barre?.classList.toggle('en-attente', scrollY < 400);
+};
+addEventListener('scroll', reduire, { passive: true });
+reduire();
+
 // Témoignages en story : clic pour agrandir, flèches du clavier pour naviguer
 const visionneuse = document.querySelector('.visionneuse');
 if (visionneuse) {

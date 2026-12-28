@@ -61,27 +61,42 @@
       <a href="accompagnement-professionnel.html">Accompagnement professionnel</a>
       <a href="a-propos.html">À propos</a>
       <a href="contact.html">Contact</a>
+      <a class="btn btn-primary menu-rdv" href="https://www.tobalgo.com/professionnels/aurelia-vetnurse" target="_blank" rel="noopener">Prendre rendez-vous</a>
     </nav>
   </div>
 </header>
 
-<section style="min-height:calc(100vh - 72px);display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(var(--overlay-photo),var(--overlay-photo)),url(assets/photos/hero-museau-chien.jpg) center/cover;color:var(--brand-lavande)">
-  <div style="max-width:820px;padding:96px 24px;display:flex;flex-direction:column;align-items:center;gap:18px">
-    <span style="font:300 14px/1.4 var(--font-display);letter-spacing:0.14em;text-transform:uppercase;color:var(--brand-lavande)">Aurélia Vetnurse, ASV en Haute-Savoie</span>
-    <h1 style="color:var(--brand-lavande)">Bilan nutritionnel, formation nutrition et premiers secours pour chiens et chats</h1>
-    <p style="font:var(--type-small);max-width:560px;margin:0">Assistante vétérinaire formée en nutrition, je simplifie le langage vétérinaire pour t'offrir des conseils clairs et adaptés.</p>
+<section class="hero hero-index">
+  <div class="hero-texte">
+    <span class="surtitre">Aurélia Vetnurse, ASV en Haute-Savoie</span>
+    <h1>Bilan nutritionnel, formation nutrition et premiers secours pour chiens et chats</h1>
+    <p>Assistante vétérinaire formée en nutrition, je simplifie le langage vétérinaire pour t'offrir des conseils clairs et adaptés.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="bilan-nutrition.html">Bilan pour mon animal</a>
+      <a class="btn btn-outline" href="formations.html">Voir les formations</a>
+    </div>
+  </div>
+  <div class="hero-photo"><img src="assets/photos/hero-museau-chien.jpg" alt="Labrador chocolat qui se lèche la truffe" fetchpriority="high"></div>
+</section>
+
+<section class="atouts">
+  <div>
+    <div style="display:flex;gap:14px;align-items:center"><svg class="icon" style="color:var(--brand-mauve)" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" /> <rect x="2" y="6" width="14" height="12" rx="2" /></svg><span style="font:400 16px/1.4 var(--font-body)">En ligne, partout en France et dans les pays francophones</span></div>
+    <div style="display:flex;gap:14px;align-items:center"><svg class="icon" style="color:var(--brand-mauve)" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg><span style="font:400 16px/1.4 var(--font-body)">Indépendante de toute marque et de tout laboratoire</span></div>
+    <div style="display:flex;gap:14px;align-items:center"><svg class="icon" style="color:var(--brand-mauve)" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <polyline points="12 6 12 12 16 14" /></svg><span style="font:400 16px/1.4 var(--font-body)">Ton bilan écrit sous 3 à 5 jours ouvrés</span></div>
+    <div style="display:flex;gap:14px;align-items:center"><svg class="icon" style="color:var(--brand-mauve)" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2" /> <path d="M5 2v2" /> <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" /> <path d="M8 15a6 6 0 0 0 12 0v-3" /> <circle cx="20" cy="10" r="2" /></svg><span style="font:400 16px/1.4 var(--font-body)">Je travaille en lien avec ton vétérinaire traitant</span></div>
   </div>
 </section>
 
-<section style="background:var(--brand-lavande);padding:88px 24px">
+<section style="background:var(--brand-lavande);padding:var(--bande) 24px">
   <div style="max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:48px">
-    <div style="display:flex;flex-direction:column;gap:16px">
+    <div class="porte lift">
       <img src="assets/photos/offre-bilan.jpg" alt="" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
       <h2 style="font:var(--type-h3);margin:8px 0 0">Je suis propriétaire d'un chien ou d'un chat</h2>
       <p style="font:var(--type-small);margin:0">🐾 Bilan nutritionnel personnalisé pour chiens et chats. Un accompagnement personnalisé, en ligne. Calculs réels, recommandations concrètes, adaptées à ton animal.</p>
       <div><a class="btn btn-primary" href="bilan-nutrition.html">Bilan nutrition</a></div>
     </div>
-    <div style="display:flex;flex-direction:column;gap:16px">
+    <div class="porte lift">
       <img src="assets/photos/formations-hero-neige.jpg" alt="" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
       <h2 style="font:var(--type-h3);margin:8px 0 0">Je suis un professionnel du milieu animalier</h2>
       <p style="font:var(--type-small);margin:0">📚 Formation nutrition canine et féline, 🚨 formation premiers secours canin et félin, et accompagnement professionnel.</p>
@@ -95,7 +110,7 @@
 
 <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));background:var(--white)">
   <div style="padding:88px 48px;display:flex;flex-direction:column;justify-content:center;gap:16px;max-width:560px;justify-self:end">
-    <h3 style="margin:0">13 ans au plus près des animaux et des humains qui veulent bien faire.</h3>
+    <h2 class="titre-bande">13 ans au plus près des animaux et des humains qui veulent bien faire.</h2>
     <p style="font:var(--type-small);margin:0">Mon parcours s'est construit entre la clinique vétérinaire, l'urgence téléphonique et le conseil terrain.</p>
     <p style="font:var(--type-small);margin:0">Aujourd'hui, je mets cette expérience au service d'une approche indépendante, scientifique et accessible, en nutrition, en prévention, et en premiers secours.</p>
     <p style="font:var(--type-small);margin:0">Basée à Thonon-les-Bains en Haute-Savoie, à deux pas de la Suisse romande, j'interviens partout en ligne, et en présentiel en Haute-Savoie.</p>
@@ -104,19 +119,43 @@
   <img src="assets/photos/aurelia-chiens-neige.jpg" alt="Aurélia Vetnurse avec ses deux chiens dans la neige" style="width:100%;height:100%;min-height:520px;object-fit:cover;object-position:45% center;display:block">
 </section>
 
-<section style="background:var(--brand-creme);padding:88px 24px">
+<section style="background:var(--brand-lavande);padding:var(--bande) 24px">
+  <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+    <h2 style="font:var(--type-h2);margin:0;text-align:center">Ils ont fait le bilan, ils en parlent mieux que moi !</h2>
+    <div class="avis-grille">
+        <div class="avis">
+          <span style="font:400 15px/1 var(--font-body)">⭐⭐⭐⭐⭐</span>
+          <p style="font:italic 400 16px/1.6 var(--font-body);margin:0;flex:1">"Un grand merci à Aurélia pour son accompagnement personnalisé ! Grâce à son bilan nutritionnel, j'ai enfin compris comment équilibrer l'alimentation de mon chien Rocky. On a adapté ses rations et depuis, il est en pleine forme et même son poids est parfait !"</p>
+          <span style="font:600 15px/1.3 var(--font-display)">Julie, propriétaire de Rocky</span>
+        </div>
+        <div class="avis">
+          <span style="font:400 15px/1 var(--font-body)">⭐⭐⭐⭐⭐</span>
+          <p style="font:italic 400 16px/1.6 var(--font-body);margin:0;flex:1">"J'ai fait un bilan nutritionnel pour Uma à la suite d'une sensibilité digestive. Aurélia a su me rassurer et a répondu à toutes mes questions. Uma n'a plus de douleurs digestives grâce à sa nouvelle alimentation, c'est un soulagement énorme."</p>
+          <span style="font:600 15px/1.3 var(--font-display)">Clara, propriétaire d'Uma</span>
+        </div>
+        <div class="avis">
+          <span style="font:400 15px/1 var(--font-body)">⭐⭐⭐⭐⭐</span>
+          <p style="font:italic 400 16px/1.6 var(--font-body);margin:0;flex:1">"J'ai consulté Aurélia pour la nutrition de Sira qui présentait des soucis de locomotion. Après une analyse concrète, il s'avérait que ses croquettes manquaient de protéines. Depuis le changement d'alimentation, son état général s'est nettement amélioré. Un véritable soulagement pour un chien sportif !"</p>
+          <span style="font:600 15px/1.3 var(--font-display)">Cécile, propriétaire de Sira</span>
+        </div>
+    </div>
+    <div style="text-align:center"><a class="btn btn-outline" href="bilan-nutrition.html#temoignages">Voir tous les témoignages</a></div>
+  </div>
+</section>
+
+<section style="background:var(--brand-creme);padding:var(--bande) 24px">
   <div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center">
-    <h3 style="margin:0">Pas encore prêt(e) pour un bilan complet ? Pas de problème.</h3>
+    <h2 class="titre-bande">Pas encore prêt(e) pour un bilan complet ? Pas de problème.</h2>
     <p style="font:var(--type-small);margin:0">Appel découverte gratuit, 15 min.</p>
     <a class="btn btn-primary" href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener">Réserver mon appel gratuit</a>
   </div>
 </section>
 
-<section style="background:linear-gradient(var(--overlay-mauve),var(--overlay-mauve)),url(assets/photos/newsletter.jpg) center/cover;background-color:var(--brand-mauve);color:var(--white);padding:120px 24px">
+<section style="background:linear-gradient(var(--overlay-mauve),var(--overlay-mauve)),url(assets/photos/newsletter.jpg) center/cover;background-color:var(--brand-mauve);color:var(--white);padding:var(--bande) 24px">
   <div style="max-width:820px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px;align-items:start">
     <div style="display:flex;flex-direction:column;gap:14px">
-      <h3 style="color:var(--white);margin:0">Inscris-toi maintenant et rejoins notre communauté de passionnés !</h3>
-      <h3 style="color:var(--white);font-style:italic;font-weight:400;margin:0">"À hauteur de truffe" 🐾</h3>
+      <h2 class="titre-bande" style="color:var(--white)">Inscris-toi maintenant et rejoins notre communauté de passionnés !</h2>
+      <h3 style="color:var(--white);font:italic 400 24px/1.3 var(--font-display);margin:0">"À hauteur de truffe" 🐾</h3>
     </div>
     <div style="display:flex;flex-direction:column;gap:14px;font:var(--type-small)">
       <p style="margin:0">Une newsletter mensuelle claire, sans jargon, sans culpabilisation.</p>
@@ -124,7 +163,7 @@
       <div class="newsletter">
         <div class="newsletter-ok" hidden>
           <svg class="icon" style="color:var(--brand-mauve)" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-          <p>Votre inscription est confirmée. À bientôt ! 🐾</p>
+          <p>Ton inscription est confirmée. À bientôt ! 🐾</p>
         </div>
         <form method="post" action="https://206670fb.sibforms.com/serve/MUIFADP8QtgTG7e7_MiGnrIGXbb3yClyYl3lGkXbzdUIMwuoz-CLecZVXv3Pp8oOhu_r38Z58LZR_FB_6Nlk3qC2XShZK7ec5wtNpdBDeaS7B8gSLAMN8zsvCL7ATrO0mhi-9m6RE0GeT6cHNMbK_9EOXgtLqUQze8ZyZmp3atfFcqaPDWUN-o3MTb4NUw8SBxJnma7evpCHnQhxmA==">
           <label for="nl-email">Ton adresse e-mail</label>
@@ -135,7 +174,7 @@
           </label>
           <input type="hidden" name="email_address_check" value="">
           <input type="hidden" name="locale" value="fr">
-          <p class="newsletter-erreur" hidden>Nous n'avons pas pu confirmer votre inscription. Réessaie dans un instant.</p>
+          <p class="newsletter-erreur" hidden>Je n'ai pas pu confirmer ton inscription. Réessaie dans un instant.</p>
           <button type="submit">Je m'inscris</button>
         </form>
       </div>
@@ -143,19 +182,23 @@
   </div>
 </section>
 
-<section style="background:var(--white);padding:88px 24px">
+<section style="background:var(--white);padding:var(--bande) 24px">
   <div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center">
-    <h3 style="margin:0">Un projet, une question, une formation à organiser ?</h3>
+    <h2 class="titre-bande">Un projet, une question, une formation à organiser ?</h2>
     <a href="mailto:aurelia.vetnurse@gmail.com" style="font:400 24px/1.3 var(--font-display);color:var(--brand-mauve)">aurelia.vetnurse@gmail.com</a>
     <a class="btn btn-primary" href="mailto:aurelia.vetnurse@gmail.com">M'écrire</a>
   </div>
 </section>
 
-<footer class="pied">
+<div class="barre-mobile">
+    <a class="btn btn-light" href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener">Appel découverte GRATUIT</a>
+  </div>
+
+<footer class="pied pied-barre">
   <div class="pied-contenu">
     <div class="pied-colonnes">
       <div class="pied-presentation">
-        <a href="index.html"><img src="assets/logo/logo-aurelia-vetnurse-lockup.svg" alt="Aurélia Vetnurse, nutrition et premiers secours"></a>
+        <a href="index.html" class="entete-logo"><img src="assets/logo/logo-aurelia-vetnurse-embleme.svg" alt="" width="64" height="64"><span><strong>Aurélia Vetnurse</strong><small>Nutrition et premiers secours</small></span></a>
         <p>Nutrition, premiers secours et prévention santé du chien et du chat. Basée à Thonon-les-Bains (Haute-Savoie), en ligne pour la France, la Suisse romande et la Belgique.</p>
         <a href="https://www.instagram.com/aurelia.vetnurse/" target="_blank" rel="noopener" class="pied-instagram" aria-label="Instagram"><svg class="icon" style="color:var(--brand-mauve)" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
       </div>
