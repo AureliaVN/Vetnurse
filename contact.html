@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact · Aurélia Vetnurse, ASV à Thonon-les-Bains</title>
 <meta name="description" content="Contacte Aurélia Vetnurse par e-mail, réserve un appel découverte gratuit ou suis-la sur Instagram. Thonon-les-Bains, Haute-Savoie, et en ligne.">
 <meta name="robots" content="index, follow">
@@ -34,45 +35,29 @@
   ]
 }
 </script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/site.js" defer></script>
 </head>
 <body>
-<x-dc>
-<helmet>
-<title>Contact · Aurélia Vetnurse, ASV à Thonon-les-Bains</title>
-<meta name="description" content="Contacte Aurélia Vetnurse par e-mail, réserve un appel découverte gratuit ou suis-la sur Instagram. Thonon-les-Bains, Haute-Savoie, et en ligne.">
-<link rel="stylesheet" href="ds/styles.css">
-<script src="ds/_ds_bundle.js"></script>
-<style>body{margin:0;background:var(--brand-lavande)}html{scroll-behavior:smooth}a{color:var(--black)}a:hover{color:var(--brand-mauve)}</style>
-</helmet>
-<div style="font-family:var(--font-body);color:var(--black);background:var(--brand-lavande)">
-<header style="position:sticky;top:0;z-index:30;background:var(--brand-mauve);height:auto;min-height:72px">
-  <div style="max-width:1240px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap">
-    <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--white)">
-      <img src="assets/logo/logo-aurelia-vetnurse-mark-light.svg" alt="" style="height:48px">
-      <span style="font:400 16px/1 var(--font-display)">Aurélia Vetnurse</span>
-    </a>
-    <sc-if value="{{ navIsMobile }}" hint-placeholder-val="{{ false }}">
-      <button type="button" onClick="{{ toggleNav }}" aria-label="Menu" style="margin-left:auto;background:transparent;border:1px solid var(--brand-lavande);border-radius:25px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="{{ navIcon }}" size="{{ 22 }}" color="var(--white)" hint-size="22px,22px"></x-import></button>
-    </sc-if>
-    <nav style="display:{{ navDisplay }};flex-direction:{{ navDir }};column-gap:18px;row-gap:{{ navRowGap }};margin-left:auto;flex-wrap:{{ navWrap }};align-items:{{ navAlign }};justify-content:{{ navJustify }};font:400 14px/1 var(--font-body);width:{{ navWidth }};padding:{{ navPad }}">
-      <a href="index.html" style="color:var(--white);text-decoration:none;padding-bottom:4px">Accueil</a>
-      <a href="bilan-nutrition.html" style="color:var(--white);text-decoration:none;padding-bottom:4px">Bilan nutrition</a>
-      <div onMouseEnter="{{ ddOpen }}" onMouseLeave="{{ ddClose }}" style="position:relative">
-        <a href="formations.html" style="color:var(--white);text-decoration:none;padding-bottom:4px;display:inline-flex;align-items:center;gap:4px">Formations<x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="chevron-down" size="{{ 14 }}" color="var(--white)" hint-size="14px,14px"></x-import></a>
-        <sc-if value="{{ dd }}" hint-placeholder-val="{{ false }}">
-          <div style="position:absolute;top:100%;left:-16px;padding-top:10px;z-index:40">
-            <div style="background:var(--brand-lavande);min-width:260px;padding:8px 0;box-shadow:var(--shadow-float);display:flex;flex-direction:column">
-              <a href="formation-premiers-secours.html" style="padding:12px 16px;text-decoration:none;font:400 14px/1.3 var(--font-body);color:var(--black)" style-hover="background:var(--white)">Premiers secours canin et félin</a>
-              <a href="formation-nutrition.html" style="padding:12px 16px;text-decoration:none;font:400 14px/1.3 var(--font-body);color:var(--black)" style-hover="background:var(--white)">Nutrition canine et féline</a>
-            </div>
+<header class="entete">
+  <div class="entete-barre">
+    <a href="index.html" class="entete-logo"><img src="assets/logo/logo-aurelia-vetnurse-lockup.svg" alt="Aurélia Vetnurse, nutrition et premiers secours"></a>
+    <button type="button" class="menu-bouton" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon icon-ouvrir" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></svg><svg class="icon icon-fermer" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button>
+    <nav id="menu" class="menu">
+      <a href="index.html">Accueil</a>
+      <a href="bilan-nutrition.html">Bilan nutrition</a>
+      <div class="menu-deroulant">
+        <a href="formations.html">Formations<svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
+        <div class="sous-menu">
+          <div>
+            <a href="formation-premiers-secours.html">Premiers secours canin et félin</a>
+            <a href="formation-nutrition.html">Nutrition canine et féline</a>
           </div>
-        </sc-if>
+        </div>
       </div>
-      <a href="accompagnement-professionnel.html" style="color:var(--white);text-decoration:none;padding-bottom:4px">Accompagnement professionnel</a>
-      <a href="a-propos.html" style="color:var(--white);text-decoration:none;padding-bottom:4px">À propos</a>
-      <a href="contact.html" style="color:var(--white);text-decoration:none;border-bottom:1px solid var(--white);padding-bottom:4px">Contact</a>
+      <a href="accompagnement-professionnel.html">Accompagnement professionnel</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="contact.html" class="actif">Contact</a>
     </nav>
   </div>
 </header>
@@ -80,21 +65,33 @@
 <section style="background:var(--brand-mauve);color:var(--brand-lavande);padding:88px 24px 72px;text-align:center">
   <div style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:16px">
     <span style="font:300 14px/1.4 var(--font-display);letter-spacing:0.14em;text-transform:uppercase">🐾 Contact</span>
-    <h1 style="font:var(--type-h1);color:var(--brand-lavande);margin:0;text-wrap:balance">On en parle ?</h1>
+    <h1 style="color:var(--brand-lavande)">On en parle ?</h1>
     <p style="font:var(--type-small);margin:0;max-width:600px;text-wrap:pretty">Une question sur ton animal, une formation à organiser ou un projet à construire : je te réponds personnellement.</p>
   </div>
 </section>
 
 <section style="background:var(--white);padding:88px 24px">
   <div style="max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px">
-    <sc-for list="{{ canaux }}" as="k" hint-placeholder-count="3">
-      <a href="{{ k.href }}" target="{{ k.target }}" rel="noopener" style="text-decoration:none;color:var(--black);background:var(--brand-lavande);padding:36px 28px;display:flex;flex-direction:column;gap:14px;transition:transform 280ms var(--ease-soft)" style-hover="transform:translateY(-6px)">
-        <span style="width:56px;height:56px;border-radius:25px;background:var(--white);display:flex;align-items:center;justify-content:center"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="{{ k.icon }}" size="{{ 28 }}" color="var(--brand-mauve)" hint-size="28px,28px"></x-import></span>
-        <h3 style="margin:0">{{ k.t }}</h3>
-        <p style="font:400 16px/1.6 var(--font-body);margin:0;flex:1">{{ k.d }}</p>
-        <span style="font:600 16px/1.3 var(--font-display);color:var(--brand-mauve);word-break:break-word">{{ k.cta }}</span>
+    
+      <a class="lift" href="mailto:aurelia.vetnurse@gmail.com" rel="noopener" style="text-decoration:none;color:var(--black);background:var(--brand-lavande);padding:36px 28px;display:flex;flex-direction:column;gap:14px">
+        <span style="width:56px;height:56px;border-radius:25px;background:var(--white);display:flex;align-items:center;justify-content:center"><svg class="icon" style="color:var(--brand-mauve)" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg></span>
+        <h3 style="margin:0">Par e-mail</h3>
+        <p style="font:400 16px/1.6 var(--font-body);margin:0;flex:1">Pour toute question, une demande de devis ou une session sur mesure.</p>
+        <span style="font:600 16px/1.3 var(--font-display);color:var(--brand-mauve);word-break:break-word">aurelia.vetnurse@gmail.com</span>
       </a>
-    </sc-for>
+      <a class="lift" href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener" style="text-decoration:none;color:var(--black);background:var(--brand-lavande);padding:36px 28px;display:flex;flex-direction:column;gap:14px">
+        <span style="width:56px;height:56px;border-radius:25px;background:var(--white);display:flex;align-items:center;justify-content:center"><svg class="icon" style="color:var(--brand-mauve)" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg></span>
+        <h3 style="margin:0">Appel découverte gratuit</h3>
+        <p style="font:400 16px/1.6 var(--font-body);margin:0;flex:1">15 minutes pour faire le point sur ton animal et voir si le bilan nutrition te convient. Sans engagement.</p>
+        <span style="font:600 16px/1.3 var(--font-display);color:var(--brand-mauve);word-break:break-word">Réserver un créneau</span>
+      </a>
+      <a class="lift" href="https://www.instagram.com/aurelia.vetnurse/" target="_blank" rel="noopener" style="text-decoration:none;color:var(--black);background:var(--brand-lavande);padding:36px 28px;display:flex;flex-direction:column;gap:14px">
+        <span style="width:56px;height:56px;border-radius:25px;background:var(--white);display:flex;align-items:center;justify-content:center"><svg class="icon" style="color:var(--brand-mauve)" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></span>
+        <h3 style="margin:0">Sur Instagram</h3>
+        <p style="font:400 16px/1.6 var(--font-body);margin:0;flex:1">Conseils, idées reçues décryptées et coulisses, au quotidien.</p>
+        <span style="font:600 16px/1.3 var(--font-display);color:var(--brand-mauve);word-break:break-word">@aurelia.vetnurse</span>
+      </a>
+    
   </div>
 </section>
 
@@ -115,73 +112,62 @@
       <p style="font:var(--type-small);margin:0">Une newsletter mensuelle pour prendre le temps.<br>Nutrition, prévention, santé animale.</p>
       <p style="font:var(--type-small);margin:0">Des explications claires, sans jargon, sans culpabilisation. ⏱️ 10 minutes de lecture. Pas plus. Un petit cadeau 🎁 de bienvenue t'attend !</p>
     </div>
-    <dc-import name="Newsletter" hint-size="100%,230px"></dc-import>
+    <div class="newsletter">
+        <div class="newsletter-ok" hidden>
+          <svg class="icon" style="color:var(--brand-mauve)" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+          <p>Votre inscription est confirmée. À bientôt ! 🐾</p>
+        </div>
+        <form method="post" action="https://206670fb.sibforms.com/serve/MUIFADP8QtgTG7e7_MiGnrIGXbb3yClyYl3lGkXbzdUIMwuoz-CLecZVXv3Pp8oOhu_r38Z58LZR_FB_6Nlk3qC2XShZK7ec5wtNpdBDeaS7B8gSLAMN8zsvCL7ATrO0mhi-9m6RE0GeT6cHNMbK_9EOXgtLqUQze8ZyZmp3atfFcqaPDWUN-o3MTb4NUw8SBxJnma7evpCHnQhxmA==">
+          <label for="nl-email">Ton adresse e-mail</label>
+          <input id="nl-email" type="email" name="EMAIL" required autocomplete="email" placeholder="prenom@exemple.fr">
+          <label class="newsletter-accord">
+            <input type="checkbox" name="OPT_IN" value="1" required>
+            <span>J'accepte de recevoir la newsletter <em>À hauteur de truffe</em>. Je peux me désinscrire à tout moment.</span>
+          </label>
+          <input type="hidden" name="email_address_check" value="">
+          <input type="hidden" name="locale" value="fr">
+          <p class="newsletter-erreur" hidden>Nous n'avons pas pu confirmer votre inscription. Réessaie dans un instant.</p>
+          <button type="submit">Je m'inscris</button>
+        </form>
+      </div>
   </div>
 </section>
 
-<footer style="background:var(--brand-lavande);border-top:1px solid var(--mauve-200);padding:44px 24px 40px">
-  <div style="max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:28px">
-      <div style="display:flex;flex-direction:column;gap:12px;grid-column:span 1">
-        <a href="index.html" style="display:block;text-decoration:none"><img src="assets/logo/logo-aurelia-vetnurse-lockup.svg" alt="Aurélia Vetnurse, nutrition et premiers secours" style="height:64px;width:auto;display:block"></a>
-        <p style="font:400 14px/1.55 var(--font-body);margin:0;color:var(--fg-2)">Nutrition, premiers secours et prévention santé du chien et du chat. Basée à Thonon-les-Bains (Haute-Savoie), en ligne pour la France, la Suisse romande et la Belgique.</p>
-        <a href="https://www.instagram.com/aurelia.vetnurse/" target="_blank" rel="noopener" aria-label="Instagram" style="width:38px;height:38px;border-radius:25px;border:1px solid var(--brand-mauve);display:flex;align-items:center;justify-content:center;transition:background 140ms var(--ease-soft)" style-hover="background:var(--white)"><x-import component-from-global-scope="AurLiaVetNurseDesignSystem_bbc17b.Icon" name="instagram" size="{{ 20 }}" color="var(--brand-mauve)" hint-size="20px,20px"></x-import></a>
+<footer class="pied">
+  <div class="pied-contenu">
+    <div class="pied-colonnes">
+      <div class="pied-presentation">
+        <a href="index.html"><img src="assets/logo/logo-aurelia-vetnurse-lockup.svg" alt="Aurélia Vetnurse, nutrition et premiers secours"></a>
+        <p>Nutrition, premiers secours et prévention santé du chien et du chat. Basée à Thonon-les-Bains (Haute-Savoie), en ligne pour la France, la Suisse romande et la Belgique.</p>
+        <a href="https://www.instagram.com/aurelia.vetnurse/" target="_blank" rel="noopener" class="pied-instagram" aria-label="Instagram"><svg class="icon" style="color:var(--brand-mauve)" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg></a>
       </div>
-      <div style="display:flex;flex-direction:column;gap:9px">
-        <span style="font:600 13px/1.3 var(--font-display);letter-spacing:0.08em;text-transform:uppercase;color:var(--brand-mauve)">Particuliers</span>
-        <a href="bilan-nutrition.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Bilan nutrition</a>
-        <a href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Appel découverte gratuit</a>
-        <a href="formation-premiers-secours.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Premiers secours canin et félin</a>
+      <div class="pied-liens">
+        <span class="pied-titre">Particuliers</span>
+        <a href="bilan-nutrition.html">Bilan nutrition</a>
+        <a href="https://tr.ee/lCwl6y1wfz" target="_blank" rel="noopener">Appel découverte gratuit</a>
+        <a href="formation-premiers-secours.html">Premiers secours canin et félin</a>
       </div>
-      <div style="display:flex;flex-direction:column;gap:9px">
-        <span style="font:600 13px/1.3 var(--font-display);letter-spacing:0.08em;text-transform:uppercase;color:var(--brand-mauve)">Professionnels</span>
-        <a href="formations.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Formations</a>
-        <a href="formation-nutrition.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Nutrition canine et féline</a>
-        <a href="accompagnement-professionnel.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Accompagnement professionnel</a>
+      <div class="pied-liens">
+        <span class="pied-titre">Professionnels</span>
+        <a href="formations.html">Formations</a>
+        <a href="formation-nutrition.html">Nutrition canine et féline</a>
+        <a href="accompagnement-professionnel.html">Accompagnement professionnel</a>
       </div>
-      <div style="display:flex;flex-direction:column;gap:9px">
-        <span style="font:600 13px/1.3 var(--font-display);letter-spacing:0.08em;text-transform:uppercase;color:var(--brand-mauve)">Aurélia</span>
-        <a href="a-propos.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">À propos</a>
-        <a href="contact.html" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Contact</a>
-        <a href="mailto:aurelia.vetnurse@gmail.com" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">aurelia.vetnurse@gmail.com</a>
-        <a href="https://aulpia.fr/" target="_blank" rel="noopener" style="color:var(--black);text-decoration:none;font:400 14px/1.4 var(--font-body)" style-hover="color:var(--brand-mauve);text-decoration:underline">Aulpia, ma gourde pour chien actif</a>
+      <div class="pied-liens">
+        <span class="pied-titre">Aurélia</span>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:aurelia.vetnurse@gmail.com">aurelia.vetnurse@gmail.com</a>
+        <a href="https://aulpia.fr/" target="_blank" rel="noopener">Aulpia, ma gourde pour chien actif</a>
       </div>
     </div>
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--mauve-200);font:400 12px/1.5 var(--font-body);color:var(--fg-2)">
+    <div class="pied-legal">
       <span>© 2026 Aurélia Vetnurse – Formation Animale · NDA 84740537674</span>
-      <div style="display:flex;gap:16px;flex-wrap:wrap">
-        <a href="mentions-legales.html" style="color:var(--fg-2)">Mentions légales</a><a href="mentions-legales.html#confidentialite" style="color:var(--fg-2)">Politique de confidentialité</a><a href="mentions-legales.html#cookies" style="color:var(--fg-2)">Cookies</a>
+      <div>
+        <a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Politique de confidentialité</a><a href="mentions-legales.html#cookies">Cookies</a>
       </div>
     </div>
   </div>
 </footer>
-</div>
-</x-dc>
-<script type="text/x-dc" data-dc-script>
-class Component extends DCLogic {
-  state = { dd: false };
-  navVals() {
-    if (!this._navInit) { this._navInit = true; this._onNavResize = () => this.forceUpdate(); window.addEventListener('resize', this._onNavResize); }
-    const m = window.innerWidth <= 820, open = !!this._navOpen;
-    return {
-      navIsMobile: m, navIcon: open ? 'x' : 'menu',
-      navDisplay: m && !open ? 'none' : 'flex', navDir: m ? 'column' : 'row', navRowGap: m ? '18px' : '12px',
-      navWidth: m ? '100%' : 'auto', navWrap: m ? 'nowrap' : 'wrap', navAlign: m ? 'flex-start' : 'center', navJustify: m ? 'flex-start' : 'flex-end', navPad: m ? '8px 0 16px' : '0',
-      toggleNav: () => { this._navOpen = !this._navOpen; this.forceUpdate(); },
-    };
-  }
-  renderVals() { return { ...this._renderVals0(), ...this.navVals() }; }
-  _renderVals0() {
-    return {
-      dd: this.state.dd, ddOpen: () => this.setState({ dd: true }), ddClose: () => this.setState({ dd: false }),
-      canaux: [
-        { icon: 'mail', t: 'Par e-mail', d: "Pour toute question, une demande de devis ou une session sur mesure.", cta: 'aurelia.vetnurse@gmail.com', href: 'mailto:aurelia.vetnurse@gmail.com', target: '_self' },
-        { icon: 'phone', t: 'Appel découverte gratuit', d: "15 minutes pour faire le point sur ton animal et voir si le bilan nutrition te convient. Sans engagement.", cta: 'Réserver un créneau', href: 'https://tr.ee/lCwl6y1wfz', target: '_blank' },
-        { icon: 'instagram', t: 'Sur Instagram', d: "Conseils, idées reçues décryptées et coulisses, au quotidien.", cta: '@aurelia.vetnurse', href: 'https://www.instagram.com/aurelia.vetnurse/', target: '_blank' },
-      ],
-    };
-  }
-}
-</script>
 </body>
 </html>
